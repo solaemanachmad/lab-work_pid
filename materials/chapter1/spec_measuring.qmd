@@ -1,0 +1,301 @@
+# Technical Specifications of Devices and Measuring Instruments
+
+## Objectives
+
+Upon completing this practicum, students are expected to be able to:
+
+a.  Identify and interpret information found on the technical name plate of electrical and electronic devices, including operating voltage, frequency, power consumption, and protection code.
+b.  Explain the technical specifications of electrical and electronic equipment.
+c.  Determine measurement range settings and instrument modes on measuring devices.
+
+## Theoretical Background
+ 
+Every electrical or electronic device carries a **nameplate** (rating plate) that summarises its design limits and safe operating parameters. Reading the nameplate correctly enables engineers and technicians to select the appropriate device, operate it within specification, and comply with regulatory requirements [@iec60034].
+ 
+Key parameters commonly found on nameplates include:
+ 
+- **Rated voltage (V)** and **frequency (Hz)** — the supply conditions for which the device was designed. Operating outside these limits can cause overheating, insulation failure, or permanent damage.
+- **Power rating (W or kVA)** — the maximum power the device can continuously consume (loads) or deliver (sources).
+- **Rated current (A)** — the maximum permissible continuous operating current.
+- **Protection code (IP XX)** — a two-digit code defined by IEC 60529 [@iec60529] indicating the degree of protection of the enclosure against solid particles (first digit, 0–6) and water ingress (second digit, 0–9). For example, IP54 denotes dust-protected and splash-proof.
+ 
+Measuring instruments such as multimeters also carry nameplate data specifying measurement ranges, input impedance, and accuracy class — information essential for selecting the correct instrument for a given task.
+
+## Equipment and Materials
+
+a.  Computer, notebook, or mobile device
+b.  Internet connection
+c.  Operating manuals for generators, motors, and analog/digital multimeters
+
+## Procedure
+
+Using the equipment and materials listed above, locate and document the technical name plates of **at least three (3) different models** from each of the following device categories:
+
+1.  **Digital or analog multimeter**
+2.  **Generator set (genset)**
+3.  **Electric motor**
+4.  **Battery (accumulator / lead-acid)**
+
+For each device, record all parameters visible on the name plate and in the operating manual. Use the data tables provided in @sec-data-specs.
+
+## Data Recording {#sec-data-specs}
+ 
+Record your findings in the tables below. Add rows as needed if more than three models are examined per category.
+ 
+```{=html}
+<script>
+function printTable(id, title) {
+  var el = document.getElementById(id);
+  var html = el ? el.innerHTML : '';
+  var win = window.open('', '_blank', 'width=900,height=650');
+  win.document.write(
+    '<!DOCTYPE html><html><head>' +
+    '<meta charset="utf-8"/>' +
+    '<title>' + title + '</title>' +
+    '<style>' +
+    'body{font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:12px;margin:24px;}' +
+    '.id-info{border:1px solid #ccc;border-radius:6px;padding:10px 14px;margin-bottom:16px;font-size:12px;line-height:2;}' +
+    '.id-info strong{color:#0B2545;}' +
+    'table{border-collapse:collapse;width:100%;}' +
+    'th,td{border:1px solid #aaa;padding:5px 8px;text-align:center;}' +
+    'thead tr:first-child th{background:#0B2545;color:#fff;font-weight:700;}' +
+    'thead tr:nth-child(2) th{background:#163A67;color:#fff;}' +
+    'tbody tr:nth-child(even){background:#f4f6fa;}' +
+    '.caption,figcaption{font-size:11px;color:#333;margin-bottom:6px;}' +
+    '</style></head><body>' +
+    '<div class="id-info">' +
+    '<strong>NIM &nbsp;&nbsp;&nbsp;:</strong> ___________________________<br>' +
+    '<strong>Name &nbsp;:</strong> ___________________________<br>' +
+    '<strong>Class &nbsp;:</strong> ___________________________' +
+    '</div>' +
+    html +
+    '</body></html>'
+  );
+  win.document.close();
+  win.focus();
+  setTimeout(function() { win.print(); }, 250);
+}
+</script>
+```
+ 
+::: {.content-visible when-format="html"}
+```{=html}
+<div style="border:1px solid var(--bs-border-color,#d0d7de);border-radius:8px;
+            padding:14px 18px;margin-bottom:1.5rem;font-size:0.9rem;line-height:2.1;">
+  <strong>ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:</strong> ___________________________________<br>
+  <strong>Name &nbsp;:</strong> ___________________________________<br>
+  <strong>Class &nbsp;:</strong> ___________________________________
+</div>
+```
+:::
+ 
+### Multimeter {.unnumbered}
+ 
+::: {#print-multimeter}
+```{r}
+#| label: tbl-multimeter
+#| tbl-cap: "Multimeter Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+mm_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Type (analog / digital)", "Rated voltage (V)",
+    "Frequency (Hz)", "Power consumption (W)", "Protection code (IP)",
+    "Measurement ranges", "Input impedance (Ω)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(mm_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(mm_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-multimeter','Multimeter Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Generator Set {.unnumbered}
+ 
+::: {#print-genset}
+```{r}
+#| label: tbl-genset
+#| tbl-cap: "Generator Set Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+gen_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Rated power output (kVA / kW)", "Rated voltage (V)",
+    "Rated frequency (Hz)", "Power factor (cos φ)", "Rated current (A)",
+    "Fuel type", "Protection code (IP)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(gen_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(gen_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-genset','Generator Set Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Electric Motor {.unnumbered}
+ 
+::: {#print-motor}
+```{r}
+#| label: tbl-motor
+#| tbl-cap: "Electric Motor Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+mot_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Rated power (kW / HP)", "Rated voltage (V)",
+    "Rated frequency (Hz)", "Rated current (A)", "Rated speed (RPM)",
+    "Insulation class", "Protection code (IP)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(mot_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(mot_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-motor','Electric Motor Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Battery (Accumulator) {.unnumbered}
+ 
+::: {#print-battery}
+```{r}
+#| label: tbl-battery
+#| tbl-cap: "Battery (Accumulator) Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+bat_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Nominal voltage (V)", "Capacity (Ah)",
+    "Cell type / chemistry", "Charging voltage (V)",
+    "Maximum charge current (A)", "Operating temperature range",
+    "Other notable specs"
+  ),
+  Model1 = rep("", 8),
+  Model2 = rep("", 8),
+  Model3 = rep("", 8)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(bat_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(bat_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-battery','Battery Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+## Discussion
+
+For each device category, discuss the following:
+
+1.  **Voltage and frequency** — What do the rated voltage and frequency values indicate? What would happen if the device were operated outside its rated range?
+
+2.  **Power rating** — What does the power value on the name plate represent? How does it relate to energy consumption or output capability?
+
+3.  **Protection code (IP rating)** — Explain the meaning of the IP code found on each device. What do the two digits represent, and what environmental conditions is the device protected against?
+
+4.  **Measurement range and mode (multimeter)** — Explain how to correctly set the measurement range and mode on the multimeters you examined. What risks arise from selecting an incorrect range?
+
+5.  **Comparison across models** — For each device category, compare the three models you found. What differences in specifications are most significant, and what factors might explain those differences?
+
+## Conclusions and Recommendations
+
+Present the conclusions that can be drawn from your discussion. Address the following points:
+
+-   What key technical parameters should be checked before selecting or operating an electrical device?
+-   What are the practical implications of ignoring name plate specifications?
+-   Provide one recommendation for best practice when working with each device category examined.

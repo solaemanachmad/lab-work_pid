@@ -1,0 +1,10 @@
+---
+number-sections: false
+tbl-colwidths: [5,10,30,5,5,5,5,5,5,5]
+---
+
+::: {.content-visible when-format="html"}
+# Homepage {.unnumbered}
+
+This page contains an outline of the content of this book. You can click on the links to navigate to the corresponding sections.
+:::

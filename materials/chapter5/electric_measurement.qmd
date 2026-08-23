@@ -1,0 +1,345 @@
+# Electric Current Measurement
+
+## Objectives
+
+a.  Assemble simple DC and AC circuits for current measurement.
+b.  Measure the DC source current and current through components using analogue and digital multimeters, and demonstrate the results.
+
+## Theoretical Background
+ 
+**Kirchhoff's Current Law (KCL)** states that the algebraic sum of all currents at any node equals zero — equivalently, the total current entering a node equals the total current leaving it [@alexander2017]:
+ 
+$$\sum I_{in} = \sum I_{out}$$
+ 
+This law governs current distribution in all circuit configurations used in this practicum.
+ 
+**Series circuit** — components are connected end-to-end in a single path. Because there is only one current path, the current is identical through every element:
+ 
+$$I_{total} = I_{R1} = I_{R2} = \cdots$$
+ 
+**Parallel circuit** — components share the same pair of terminals. Current divides among the branches according to their resistance; the total supply current equals the sum of branch currents:
+ 
+$$I_{total} = I_{R1} + I_{R2} + \cdots = V \left(\frac{1}{R_1} + \frac{1}{R_2} + \cdots\right)$$
+ 
+The current through any branch $R_n$ follows the **current divider rule** [@hayt2012]:
+ 
+$$I_{Rn} = \frac{R_{eq}}{R_n} \cdot I_{total}$$
+ 
+where $R_{eq}$ is the equivalent parallel resistance.
+ 
+**Series-parallel circuit** — a combination of both topologies. Analysis proceeds by first reducing parallel branches to their equivalent resistance, then applying series rules to the simplified network.
+
+## Equipment and Materials
+
+a.  Analogue multimeter (UX960TR)
+b.  DC power supply
+c.  Resistors (assorted)
+d.  Breadboard
+e.  Jumper wires
+
+## Procedure
+
+::: panel-tabset
+### 1) Simple Circuit
+
+1.  Assemble the circuit shown in @fig-simple with one resistor value.
+2.  To measure current, the ammeter is connected in **series**.
+3.  Read and record the current measurement in @tbl-simple-circuit.
+4.  Repeat for **9 different resistors**.
+
+![Simple current measurement circuit](images/circuit_simple.png){#fig-simple fig-align="center" width="65%"}
+
+### 2) Series Circuit
+
+1.  Assemble the circuit shown in @fig-series using two resistors connected in **series**.
+2.  Read the current through R₁ and R₂ and record in @tbl-series-circuit.
+3.  Repeat for **4 different resistor pairs**.
+
+![Series circuit for current measurement](images/circuit_series.png){#fig-series fig-align="center" width="65%"}
+
+### 3) Parallel Circuit
+
+1.  Assemble the circuit shown in @fig-parallel using two resistors connected in **parallel**.
+2.  Read the current through R₁ and R₂ and record in @tbl-parallel-circuit.
+3.  Repeat for **4 different resistor pairs**.
+
+![Parallel circuit for current measurement](images/circuit_parallel.png){#fig-parallel fig-align="center" width="65%"}
+
+### 4) Series-Parallel Circuit
+
+1.  Assemble the circuit shown in @fig-serpar using resistors arranged in a **series-parallel** configuration.
+2.  Read the current through R₁, R₂, R₃, and R₄ and record in @tbl-serpar-circuit.
+3.  Repeat for **4 different resistor combinations**.
+
+![Series-parallel circuit for current measurement](images/circuit_serpar.png){#fig-serpar fig-align="center" width="65%"}
+:::
+
+## Discussion Questions
+
+a.  What is the correct position of the ammeter when measuring current?
+b.  What is the characteristic of current in a **series** circuit?
+c.  What is the characteristic of current in a **parallel** circuit?
+
+
+::: {.callout-note title="Lab Report Note"}
+In your lab report, calculate the theoretical current for selected observations and compare with measured values, then compute the percentage error. Include at least **3 sample calculations** for [-@tbl-simple-circuit] and at least **1 sample calculation** each for [-@tbl-series-circuit], [-@tbl-parallel-circuit], and [-@tbl-serpar-circuit].
+:::
+ 
+## Data Recording {#sec-data-electric}
+ 
+```{=html}
+<script>
+function printTable(id, title) {
+  var el = document.getElementById(id);
+  var html = el ? el.innerHTML : '';
+  var win = window.open('', '_blank', 'width=900,height=650');
+  win.document.write(
+    '<!DOCTYPE html><html><head>' +
+    '<meta charset="utf-8"/>' +
+    '<title>' + title + '</title>' +
+    '<style>' +
+    'body{font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:12px;margin:24px;}' +
+    '.group-info{border:1px solid #ccc;border-radius:6px;padding:12px 16px;margin-bottom:18px;font-size:12px;line-height:2;}' +
+    '.group-info strong{color:#0B2545;}' +
+    'table{border-collapse:collapse;width:100%;}' +
+    'th,td{border:1px solid #aaa;padding:5px 8px;text-align:center;}' +
+    'thead tr:first-child th{background:#0B2545;color:#fff;font-weight:700;}' +
+    'tbody tr:nth-child(even){background:#f4f6fa;}' +
+    '.caption,figcaption{font-size:11px;color:#333;margin-bottom:6px;}' +
+    '</style></head><body>' +
+    '<div class="group-info">' +
+    '<table style="width:auto; border:none; margin:0;">' +
+      '<tr><td style="border:none; text-align:left; padding:0 10px 0 0;"><strong>Day / Date</strong></td><td style="border:none; text-align:left; padding:0 10px 0 0;"><strong>:</strong></td><td style="border:none; text-align:left; padding:0;">___________________________</td></tr>' +
+      '<tr><td style="border:none; text-align:left; padding:0 10px 0 0;"><strong>Group</strong></td><td style="border:none; text-align:left; padding:0 10px 0 0;"><strong>:</strong></td><td style="border:none; text-align:left; padding:0;">___________________________</td></tr>' +
+      '<tr><td style="border:none; text-align:left; padding:0 10px 0 0; vertical-align:top;"><strong>Members</strong></td><td style="border:none; text-align:left; padding:0 10px 0 0; vertical-align:top;"><strong>:</strong></td><td style="border:none; text-align:left; padding:0;">1) _________________________<br>2) _________________________<br>3) _________________________</td></tr>' +
+    '</table>' +
+    '</div>' +
+    html +
+    '</body></html>'
+  );
+  win.document.close();
+  win.focus();
+  setTimeout(function() { win.print(); }, 250);
+}
+</script>
+```
+ 
+::: {.content-visible when-format="html"}
+```{=html}
+<div style="border:1px solid var(--bs-border-color,#d0d7de); border-radius:8px; padding:14px 18px; margin-bottom:1.5rem; font-size:0.9rem; line-height:2.1;">
+  <div style="display: grid; grid-template-columns: max-content max-content 1fr; column-gap: 10px;">
+    <strong>Day / Date</strong>
+    <span>:</span>
+    <span>___________________________________</span>
+ 
+    <strong>Group</strong>
+    <span>:</span>
+    <span>___________________________________</span>
+ 
+    <strong>Members</strong>
+    <span>:</span>
+    <span>
+      1) _________________________________<br>
+      2) _________________________________<br>
+      3) _________________________________
+    </span>
+  </div>
+</div>
+```
+:::
+ 
+### Simple Circuit {.unnumbered}
+ 
+::: {#print-simple}
+```{r}
+#| label: tbl-simple-circuit
+#| tbl-cap: "Simple Circuit Current Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+t1 <- data.frame(
+  No       = 1:10,
+  Resistor = rep("", 10),
+  Current  = rep("", 10)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(t1,
+        col.names = c("No.", "Resistor Value", "Current"),
+        align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(t1,
+        col.names = c("No.", "Resistor Value", "Current"),
+        align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-simple','Simple Circuit Current Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Series Circuit {.unnumbered}
+ 
+::: {#print-series}
+```{r}
+#| label: tbl-series-circuit
+#| tbl-cap: "Series Circuit Current Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+t2 <- data.frame(
+  No   = 1:5,
+  R1v  = rep("", 5),
+  R2v  = rep("", 5),
+  I_R1 = rep("", 5),
+  I_R2 = rep("", 5)
+)
+ 
+col_r2 <- if (knitr::is_html_output()) {
+  c("No.", "R<sub>1</sub>", "R<sub>2</sub>", "R<sub>1</sub>", "R<sub>2</sub>")
+} else {
+  c("No.", "$R_1$", "$R_2$", "$R_1$", "$R_2$")
+}
+ 
+if (knitr::is_html_output()) {
+  kable(t2, format = "html", col.names = col_r2, align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Resistor Value" = 2, "Current" = 2)) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(t2, format = "latex",
+        col.names = col_r2, align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-series','Series Circuit Current Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Parallel Circuit {.unnumbered}
+ 
+::: {#print-parallel}
+```{r}
+#| label: tbl-parallel-circuit
+#| tbl-cap: "Parallel Circuit Current Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+t3 <- data.frame(
+  No   = 1:5,
+  R1v  = rep("", 5),
+  R2v  = rep("", 5),
+  I_R1 = rep("", 5),
+  I_R2 = rep("", 5)
+)
+ 
+col_r2 <- if (knitr::is_html_output()) {
+  c("No.", "R<sub>1</sub>", "R<sub>2</sub>", "R<sub>1</sub>", "R<sub>2</sub>")
+} else {
+  c("No.", "$R_1$", "$R_2$", "$R_1$", "$R_2$")
+}
+ 
+if (knitr::is_html_output()) {
+  kable(t3, format = "html", col.names = col_r2, align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Resistor Value" = 2, "Current" = 2)) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(t3, format = "latex",
+        col.names = col_r2, align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-parallel','Parallel Circuit Current Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Series-Parallel Circuit {.unnumbered}
+ 
+::: {#print-series-parallel}
+```{r}
+#| label: tbl-serpar-circuit
+#| tbl-cap: "Series-Parallel Circuit Current Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+t4 <- data.frame(
+  No   = 1:5,
+  R1v  = rep("", 5),
+  R2v  = rep("", 5),
+  R3v  = rep("", 5),
+  R4v  = rep("", 5),
+  I_R1 = rep("", 5),
+  I_R2 = rep("", 5),
+  I_R3 = rep("", 5),
+  I_R4 = rep("", 5)
+)
+ 
+col_r4 <- if (knitr::is_html_output()) {
+  c("No.", "R<sub>1</sub>", "R<sub>2</sub>", "R<sub>3</sub>", "R<sub>4</sub>",
+    "R<sub>1</sub>", "R<sub>2</sub>", "R<sub>3</sub>", "R<sub>4</sub>")
+} else {
+  c("No.", "$R_1$", "$R_2$", "$R_3$", "$R_4$",
+    "$R_1$", "$R_2$", "$R_3$", "$R_4$")
+}
+ 
+if (knitr::is_html_output()) {
+  kable(t4, format = "html", col.names = col_r4, align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Resistor Value" = 4, "Current" = 4)) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(t4, format = "latex",
+        col.names = col_r4, align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-series-parallel','Series-Parallel Circuit Current Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::

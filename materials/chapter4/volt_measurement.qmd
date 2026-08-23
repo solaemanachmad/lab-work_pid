@@ -1,0 +1,297 @@
+# DC and AC Voltage Measurement Using a Multimeter
+
+## Objectives
+
+Upon completing this practicum, students are expected to be able to:
+
+a.  Assemble simple DC and AC circuits.
+b.  Measure the DC source voltage and voltage drops across components using a multimeter and demonstrate the results.
+c.  Measure the AC source voltage and voltage drops across components using a multimeter and demonstrate the results.
+
+## Theoretical Background
+ 
+**Kirchhoff's Voltage Law (KVL)** states that the algebraic sum of all voltages around any closed loop in a circuit equals zero [@alexander2017]. For a series circuit, this means:
+ 
+$$V_{in} = V_{R1} + V_{R2}$$
+ 
+As an example, consider a 9 V input connected to two series resistors R₁ = 3 Ω and R₂ = 6 Ω. The current flowing through the circuit is:
+ 
+$$I = \frac{V_{in}}{R_{tot}} = \frac{V_{in}}{R_1 + R_2} = \frac{9\text{ V}}{3\text{ Ω} + 6\text{ Ω}} = 1\text{ A}$$
+ 
+The voltage across R₁ is:
+ 
+$$V_{R1} = I \cdot R_1 = 1\text{ A} \times 3\text{ Ω} = 3\text{ V}$$
+ 
+The voltage across R₂ is:
+ 
+$$V_{R2} = I \cdot R_2 = 1\text{ A} \times 6\text{ Ω} = 6\text{ V}$$
+ 
+This confirms $V_{in} = V_{R1} + V_{R2} = 3\text{ V} + 6\text{ V} = 9\text{ V}$, consistent with KVL. The output voltage $V_{out}$ across R₂ can be expressed as the **voltage divider formula** [@hayt2012]:
+ 
+$$V_{out} = V_{R2} = \frac{R_2}{R_1 + R_2} \cdot V_{in}$$
+ 
+Similarly, the voltage across R₁:
+ 
+$$V_{R1} = \frac{R_1}{R_1 + R_2} \cdot V_{in}$$
+
+## Equipment and Materials
+
+The following equipment and materials are required for this practicum:
+
+a.  Analogue multimeter (Heles UX-960TR)
+b.  Resistors (assorted)
+c.  Jumper wires
+d.  Breadboard
+e.  DC and AC power supply
+
+## Procedure
+
+::::: panel-tabset
+### 1) Preparation
+
+1.  Calibrate the multimeter before use.
+2.  Select **10 resistors** and record their resistance values in @tbl-resistor-selection.
+
+### 2) DC Voltage Measurement
+
+::: callout-note
+When measuring voltage, the multimeter is connected in **parallel** with the component under test.
+:::
+
+1.  Set the selector knob to the **DCV** position at the **10 DCV** range.
+2.  Assemble the circuit as shown in @fig-dc-circuit.
+3.  Apply a **10 V DC** input voltage.
+4.  Vary the values of Rₐ and R_b, then measure and record the voltages as specified in @tbl-dc-voltage.
+5.  If the reading is too small, reduce the range until the needle deflects visibly. If the needle moves to the left, the probes are reversed — swap their polarity.
+
+![DC voltage measurement circuit](images/dc_circuit.png){#fig-dc-circuit fig-align="center" width="70%"}
+
+### 3) AC Voltage Measurement
+
+::: callout-note
+When measuring AC voltage, polarity does **not** need to be observed — the probes may be connected in either orientation.
+:::
+
+1.  Set the selector knob to the **ACV** position at the **10 ACV** range.
+2.  Assemble the circuit as shown in @fig-ac-circuit.
+3.  Apply a **9 V AC** input voltage.
+4.  Vary the values of Rₐ and R_b, then measure and record the voltages as specified in @tbl-ac-voltage.
+
+![AC voltage measurement circuit](images/ac_circuit.png){#fig-ac-circuit fig-align="center" width="70%"}
+:::::
+
+## Data Recording {#sec-data-voltage}
+ 
+```{=html}
+<script>
+function printTable(id, title) {
+  var el = document.getElementById(id);
+  var html = el ? el.innerHTML : '';
+  var win = window.open('', '_blank', 'width=900,height=650');
+  win.document.write(
+    '<!DOCTYPE html><html><head>' +
+    '<meta charset="utf-8"/>' +
+    '<title>' + title + '</title>' +
+    '<style>' +
+    'body{font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:12px;margin:24px;}' +
+    '.id-info{border:1px solid #ccc;border-radius:6px;padding:10px 14px;margin-bottom:16px;font-size:12px;line-height:2;}' +
+    '.id-info strong{color:#0B2545;}' +
+    'table{border-collapse:collapse;width:100%;}' +
+    'th,td{border:1px solid #aaa;padding:5px 8px;text-align:center;}' +
+    'thead tr:first-child th{background:#0B2545;color:#fff;font-weight:700;}' +
+    'thead tr:nth-child(2) th{background:#163A67;color:#fff;}' +
+    'tbody tr:nth-child(even){background:#f4f6fa;}' +
+    '.caption,figcaption{font-size:11px;color:#333;margin-bottom:6px;}' +
+    '</style></head><body>' +
+    '<div class="id-info">' +
+    '<strong>NIM &nbsp;&nbsp;&nbsp;:</strong> ___________________________<br>' +
+    '<strong>Name &nbsp;:</strong> ___________________________<br>' +
+    '<strong>Class &nbsp;:</strong> ___________________________' +
+    '</div>' +
+    html +
+    '</body></html>'
+  );
+  win.document.close();
+  win.focus();
+  setTimeout(function() { win.print(); }, 250);
+}
+</script>
+```
+ 
+::: {.content-visible when-format="html"}
+```{=html}
+<div style="border:1px solid var(--bs-border-color,#d0d7de);border-radius:8px;
+            padding:14px 18px;margin-bottom:1.5rem;font-size:0.9rem;line-height:2.1;">
+  <strong>ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:</strong> ___________________________________<br>
+  <strong>Name &nbsp;:</strong> ___________________________________<br>
+  <strong>Class &nbsp;:</strong> ___________________________________
+</div>
+```
+:::
+ 
+### Resistor {.unnumbered}
+ 
+::: {#print-resistor}
+```{r}
+#| label: tbl-resistor-selection
+#| tbl-cap: "Resistor Selection"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+r_df <- data.frame(
+  R1   = paste0("R", 1:5),
+  Res1 = rep("", 5),
+  R2   = paste0("R", 6:10),
+  Res2 = rep("", 5)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(r_df,
+        col.names = c("R", "Resistance", "R", "Resistance"),
+        align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(r_df,
+        col.names = c("R", "Resistance", "R", "Resistance"),
+        align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-resistor','Resistor Selection')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### DC Voltage {.unnumbered}
+ 
+::: {#print-dc-voltage}
+```{r}
+#| label: tbl-dc-voltage
+#| tbl-cap: "DC Voltage Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+dc_df <- data.frame(
+  No      = 1:5,
+  Ra      = c("R1","R2","R3","R4","R5"),
+  Rb      = c("R6","R7","R8","R9","R10"),
+  Largest = rep("", 5),
+  VAB_m   = rep("", 5),
+  VBC_m   = rep("", 5),
+  VAC_m   = rep("", 5),
+  VAB_c   = rep("", 5),
+  VBC_c   = rep("", 5),
+  VAC_c   = rep("", 5),
+  Error   = rep("", 5)
+)
+ 
+col_dc <- if (knitr::is_html_output()) {
+  c("No.", "R<sub>a</sub>", "R<sub>b</sub>", "Largest R",
+    "V<sub>AB</sub>", "V<sub>BC</sub>", "V<sub>AC</sub>",
+    "V<sub>AB</sub>", "V<sub>BC</sub>", "V<sub>AC</sub>", "Error (%)")
+} else {
+  c("No.", "$R_a$", "$R_b$", "Largest R",
+    "$V_{AB}$", "$V_{BC}$", "$V_{AC}$",
+    "$V_{AB}$", "$V_{BC}$", "$V_{AC}$", "Error (\\%)")
+}
+ 
+if (knitr::is_html_output()) {
+  kable(dc_df, format = "html", col.names = col_dc, align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Resistor" = 3,
+                       "Voltage Measurement" = 3,
+                       "Voltage Calculation" = 3,
+                       " " = 1)) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(dc_df, format = "latex",
+        col.names = col_dc, align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-dc-voltage','DC Voltage Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### AC Voltage {.unnumbered}
+ 
+::: {#print-ac-voltage}
+```{r}
+#| label: tbl-ac-voltage
+#| tbl-cap: "AC Voltage Measurement"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+ac_df <- data.frame(
+  No      = 1:5,
+  Ra      = c("R1","R2","R3","R4","R5"),
+  Rb      = c("R6","R7","R8","R9","R10"),
+  Largest = rep("", 5),
+  VAB_m   = rep("", 5),
+  VBC_m   = rep("", 5),
+  VAC_m   = rep("", 5),
+  VAB_c   = rep("", 5),
+  VBC_c   = rep("", 5),
+  VAC_c   = rep("", 5),
+  Error   = rep("", 5)
+)
+ 
+col_ac <- if (knitr::is_html_output()) {
+  c("No.", "R<sub>a</sub>", "R<sub>b</sub>", "Largest R",
+    "V<sub>AB</sub>", "V<sub>BC</sub>", "V<sub>AC</sub>",
+    "V<sub>AB</sub>", "V<sub>BC</sub>", "V<sub>AC</sub>", "Error (%)")
+} else {
+  c("No.", "$R_a$", "$R_b$", "Largest R",
+    "$V_{AB}$", "$V_{BC}$", "$V_{AC}$",
+    "$V_{AB}$", "$V_{BC}$", "$V_{AC}$", "Error (\\%)")
+}
+ 
+if (knitr::is_html_output()) {
+  kable(ac_df, format = "html", col.names = col_ac, align = "c", escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Resistor" = 3,
+                       "Voltage Measurement" = 3,
+                       "Voltage Calculation" = 3,
+                       " " = 1)) |>
+    column_spec(1, width = "3em") |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(ac_df, format = "latex",
+        col.names = col_ac, align = "c", escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-ac-voltage','AC Voltage Measurement')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::

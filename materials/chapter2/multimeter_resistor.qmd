@@ -1,0 +1,308 @@
+# Introduction to the Multimeter and Resistors
+
+## Objectives
+
+Upon completing this practicum, students are expected to be able to:
+
+a.  Understand and explain the functions of electrical measuring instruments and how to use them.
+b.  Read resistor values from colour-band codes.
+c.  Measure resistor values using a multimeter.
+
+## Theoretical Background
+ 
+### Multimeter
+ 
+A **multimeter** is a versatile instrument that combines voltmeter, ammeter, and ohmmeter functions in a single device. The analogue type uses a moving-coil mechanism whose needle deflection is proportional to the measured quantity [@floyd2010]. Before each resistance measurement, the instrument must be **zero-adjusted**: short the probes and rotate the zero-ohm knob until the needle rests exactly at 0 Ω. This step compensates for internal battery voltage variation and must be repeated whenever the range selector is changed.
+ 
+### Resistors and the Colour-Band Code
+ 
+A **resistor** is a passive component that limits the flow of electric current according to Ohm's Law ($V = IR$). Its resistance value is encoded using the IEC 60062 **colour-band system**, in which each colour represents a digit or multiplier [@floyd2010]:
+ 
+| Colour | Digit | Multiplier |
+|--------|:-----:|:----------:|
+| Black  | 0 | ×1 |
+| Brown  | 1 | ×10 |
+| Red    | 2 | ×100 |
+| Orange | 3 | ×1 k |
+| Yellow | 4 | ×10 k |
+| Green  | 5 | ×100 k |
+| Blue   | 6 | ×1 M |
+| Violet | 7 | ×10 M |
+| Gold   | — | ×0.1 |
+| Silver | — | ×0.01 |
+ 
+For a **four-band** resistor: bands 1–2 are significant digits, band 3 is the multiplier, and band 4 is the tolerance. **Five-band** resistors add a third significant digit before the multiplier.
+ 
+
+## Equipment and Materials
+
+The following equipment and materials are required for this practicum:
+
+a.  Electrical measuring instruments: ohmmeter, ammeter, voltmeter (analogue multimeter).
+b.  Colour-band resistors (assorted values).
+c.  Chalk resistor board.
+
+## Procedure
+
+::: panel-tabset
+### 1) Multimeter Calibration
+
+1.  Connect the probes to the multimeter — the red probe to the positive terminal and the black probe to the negative (COM) terminal.
+2.  Set the multimeter mode to resistance measurement at **×10**.
+3.  Touch the positive and negative probes together until the needle deflects to the right.
+4.  If the needle does not point to zero, turn the **zero-adjustment knob** on the front panel until the needle rests exactly at zero.
+5.  Switch the multimeter mode to resistance measurement at **×1**.
+6.  Repeat steps 3 and 4.
+
+### 2) Identifying Resistor Values from Colour Bands
+
+1.  Fifteen resistors with different values have been provided. Identify the colour of each band on every resistor and read its resistance value.
+2.  A chalk resistor board has also been provided. Identify the meaning of each label, determine the resistance value, and add any additional notes where applicable.
+
+### 3) Measuring Resistor Values
+
+1.  For each colour-band resistor, measure its resistance using the multimeter.
+2.  Set the measurement mode to **×1**, **×10**, **×1k**, and **×10k** in turn, and record the needle reading for each mode.
+:::
+
+## Data Recording {#sec-data-specs}
+ 
+Record your findings in the tables below. Add rows as needed if more than three models are examined per category.
+ 
+```{=html}
+<script>
+function printTable(id, title) {
+  var el = document.getElementById(id);
+  var html = el ? el.innerHTML : '';
+  var win = window.open('', '_blank', 'width=900,height=650');
+  win.document.write(
+    '<!DOCTYPE html><html><head>' +
+    '<meta charset="utf-8"/>' +
+    '<title>' + title + '</title>' +
+    '<style>' +
+    'body{font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:12px;margin:24px;}' +
+    '.id-info{border:1px solid #ccc;border-radius:6px;padding:10px 14px;margin-bottom:16px;font-size:12px;line-height:2;}' +
+    '.id-info strong{color:#0B2545;}' +
+    'table{border-collapse:collapse;width:100%;}' +
+    'th,td{border:1px solid #aaa;padding:5px 8px;text-align:center;}' +
+    'thead tr:first-child th{background:#0B2545;color:#fff;font-weight:700;}' +
+    'thead tr:nth-child(2) th{background:#163A67;color:#fff;}' +
+    'tbody tr:nth-child(even){background:#f4f6fa;}' +
+    '.caption,figcaption{font-size:11px;color:#333;margin-bottom:6px;}' +
+    '</style></head><body>' +
+    '<div class="id-info">' +
+    '<strong>NIM &nbsp;&nbsp;&nbsp;:</strong> ___________________________<br>' +
+    '<strong>Name &nbsp;:</strong> ___________________________<br>' +
+    '<strong>Class &nbsp;:</strong> ___________________________' +
+    '</div>' +
+    html +
+    '</body></html>'
+  );
+  win.document.close();
+  win.focus();
+  setTimeout(function() { win.print(); }, 250);
+}
+</script>
+```
+ 
+::: {.content-visible when-format="html"}
+```{=html}
+<div style="border:1px solid var(--bs-border-color,#d0d7de);border-radius:8px;
+            padding:14px 18px;margin-bottom:1.5rem;font-size:0.9rem;line-height:2.1;">
+  <strong>ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:</strong> ___________________________________<br>
+  <strong>Name &nbsp;:</strong> ___________________________________<br>
+  <strong>Class &nbsp;:</strong> ___________________________________
+</div>
+```
+:::
+ 
+### Multimeter {.unnumbered}
+ 
+::: {#print-multimeter}
+```{r}
+#| label: tbl-multimeter
+#| tbl-cap: "Multimeter Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+mm_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Type (analog / digital)", "Rated voltage (V)",
+    "Frequency (Hz)", "Power consumption (W)", "Protection code (IP)",
+    "Measurement ranges", "Input impedance (Ω)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(mm_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(mm_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-multimeter','Multimeter Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Generator Set {.unnumbered}
+ 
+::: {#print-genset}
+```{r}
+#| label: tbl-genset
+#| tbl-cap: "Generator Set Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+gen_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Rated power output (kVA / kW)", "Rated voltage (V)",
+    "Rated frequency (Hz)", "Power factor (cos φ)", "Rated current (A)",
+    "Fuel type", "Protection code (IP)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(gen_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(gen_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-genset','Generator Set Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Electric Motor {.unnumbered}
+ 
+::: {#print-motor}
+```{r}
+#| label: tbl-motor
+#| tbl-cap: "Electric Motor Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+mot_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Rated power (kW / HP)", "Rated voltage (V)",
+    "Rated frequency (Hz)", "Rated current (A)", "Rated speed (RPM)",
+    "Insulation class", "Protection code (IP)", "Other notable specs"
+  ),
+  Model1 = rep("", 9),
+  Model2 = rep("", 9),
+  Model3 = rep("", 9)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(mot_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(mot_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-motor','Electric Motor Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+### Battery (Accumulator) {.unnumbered}
+ 
+::: {#print-battery}
+```{r}
+#| label: tbl-battery
+#| tbl-cap: "Battery (Accumulator) Name Plate Data"
+#| echo: false
+#| message: false
+#| warning: false
+library(knitr)
+library(kableExtra)
+ 
+bat_df <- data.frame(
+  Parameter = c(
+    "Brand / Model", "Nominal voltage (V)", "Capacity (Ah)",
+    "Cell type / chemistry", "Charging voltage (V)",
+    "Maximum charge current (A)", "Operating temperature range",
+    "Other notable specs"
+  ),
+  Model1 = rep("", 8),
+  Model2 = rep("", 8),
+  Model3 = rep("", 8)
+)
+ 
+if (knitr::is_html_output()) {
+  kable(bat_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(full_width = TRUE, font_size = 13) |>
+    row_spec(0, bold = TRUE)
+} else {
+  kable(bat_df,
+        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
+        align = c("l", "c", "c", "c"), escape = FALSE) |>
+    kable_styling(latex_options = "scale_down")
+}
+```
+:::
+ 
+::: {.content-visible when-format="html"}
+<div class="mt-2">
+<button class="btn btn-sm btn-outline-secondary"
+        onclick="printTable('print-battery','Battery Name Plate Data')">
+  <i class="bi bi-printer"></i> Print Table
+</button>
+</div>
+:::
+ 
+## Discussion

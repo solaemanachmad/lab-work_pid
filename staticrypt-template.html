@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0B2545;
+      --navy-600:   #163A67;
+      --navy-100:   #E7ECF3;
+      --gold:       #C99A2E;
+      --gold-600:   #AD8324;
+      --gold-100:   #F7EFDA;
+      --ink:        #14213D;
+      --muted:      #5a6a82;
+      --border:     #d4dce9;
+      --surface:    #f8fafc;
+      --white:      #ffffff;
+      --error:      #b91c1c;
+      --error-bg:   #fef2f2;
+      --error-bdr:  #fca5a5;
+    }
+
+    body {
+      font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+      background: var(--navy);
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      /* Subtle radial glow — intentional, not decoration */
+      background-image:
+        radial-gradient(ellipse 60% 45% at 25% 15%, rgba(201,154,46,0.09) 0%, transparent 100%),
+        radial-gradient(ellipse 50% 50% at 75% 85%, rgba(22,58,103,0.7)  0%, transparent 100%);
+    }
+
+    /* ── Card ───────────────────────────────────────── */
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      border-top: 4px solid var(--gold);
+      box-shadow:
+        0 2px  4px  rgba(0,0,0,0.12),
+        0 8px  24px rgba(0,0,0,0.22),
+        0 24px 48px rgba(0,0,0,0.18);
+      padding: 2.5rem 2.25rem 2rem;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    /* ── Lock icon ──────────────────────────────────── */
+    .lock-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .lock-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--gold-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(201,154,46,0.25);
+    }
+
+    .lock-circle svg {
+      width: 26px;
+      height: 26px;
+      fill: var(--gold-600);
+    }
+
+    /* ── Identity ───────────────────────────────────── */
+    .eyebrow {
+      text-align: center;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--gold-600);
+      margin-bottom: 0.3rem;
+    }
+
+    .card-title {
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+      text-wrap: balance;
+      margin-bottom: 0.4rem;
+    }
+
+    .card-sub {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 1.75rem;
+    }
+
+    /* ── Form ───────────────────────────────────────── */
+    .field-label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      margin-bottom: 0.4rem;
+    }
+
+    #staticrypt-password {
+      display: block;
+      width: 100%;
+      padding: 0.62rem 0.85rem;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--ink);
+      background: var(--surface);
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+      outline: none;
+      margin-bottom: 0.75rem;
+    }
+
+    #staticrypt-password:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201,154,46,0.2);
+      background: var(--white);
+    }
+
+    #staticrypt-password::placeholder { color: #a8b6c8; }
+
+    /* ── Button ─────────────────────────────────────── */
+    .btn-unlock {
+      display: block;
+      width: 100%;
+      padding: 0.7rem 1rem;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+    }
+
+    .btn-unlock:hover {
+      background: var(--navy-600);
+      box-shadow: 0 4px 14px rgba(11,37,69,0.32);
+    }
+
+    .btn-unlock:active {
+      transform: scale(0.985);
+    }
+
+    .btn-unlock:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    /* ── Error ──────────────────────────────────────── */
+    #staticrypt-failed {
+      display: none;
+      align-items: flex-start;
+      gap: 0.5rem;
+      background: var(--error-bg);
+      border: 1px solid var(--error-bdr);
+      border-left: 3px solid var(--error);
+      border-radius: 7px;
+      padding: 0.6rem 0.75rem;
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--error);
+      line-height: 1.45;
+    }
+
+    #staticrypt-failed.staticrypt-show { display: flex; }
+
+    /* ── Hint ───────────────────────────────────────── */
+    .staticrypt-hint {
+      margin-top: 0.65rem;
+      font-size: 0.77rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* ── Remember me ────────────────────────────────── */
+    .remember-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      min-height: 1.2rem; /* stable even when empty */
+    }
+
+    #staticrypt-remember {
+      accent-color: var(--gold);
+      width: 14px;
+      height: 14px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .remember-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* ── Footer branding ────────────────────────────── */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-top: 1.75rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid #edf0f5;
+    }
+
+    .gold-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .branding {
+      font-size: 0.7rem;
+      color: #99a9bc;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── Responsive ─────────────────────────────────── */
+    @media (max-width: 440px) {
+      .card { padding: 2rem 1.5rem 1.75rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+  {crypto_engine}
+</head>
+<body>
+
+  <!-- Encrypted content — hidden, injected by StatiCrypt -->
+  <div id="staticrypt-encrypted" style="display:none">{encrypted}</div>
+
+  <div class="card">
+
+    <!-- Lock icon -->
+    <div class="lock-wrap">
+      <div class="lock-circle">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 10h-1V7A5 5 0 0 0 7 7v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2
+                   2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-6 7a1.5 1.5 0 1 1
+                   0-3 1.5 1.5 0 0 1 0 3zm3.1-7H8.9V7a3.1 3.1 0 0 1 6.2 0v3z"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Identity -->
+    <p class="eyebrow">Protected Content</p>
+    <h1 class="card-title">{title}</h1>
+    <p class="card-sub">{instructions}</p>
+
+    <!-- Password form -->
+    <form id="staticrypt-form" action="#" novalidate>
+      <label class="field-label" for="staticrypt-password">Password</label>
+      <input
+        id="staticrypt-password"
+        type="password"
+        placeholder="{passphrase_placeholder}"
+        autocomplete="current-password"
+        autofocus
+      />
+      <button type="submit" class="btn-unlock">{decrypt_button}</button>
+    </form>
+
+    <!-- Error feedback (shown by StatiCrypt on wrong password) -->
+    <div id="staticrypt-failed" role="alert">
+      <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" style="flex-shrink:0;margin-top:1px">
+        <path fill-rule="evenodd" d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0zm-8-3a1
+        1 0 0 0-1 1v3a1 1 0 1 0 2 0V8a1 1 0 0 0-1-1zm0 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"
+        clip-rule="evenodd"/>
+      </svg>
+      <span>Incorrect password. Please try again.</span>
+    </div>
+
+    <!-- Hint (injected if --hint is set in CLI) -->
+    {hint}
+
+    <!-- Remember me -->
+    <div class="remember-row">
+      {remember_me}
+      <label class="remember-label" for="staticrypt-remember">{remember_me_label}</label>
+    </div>
+
+    <!-- UGM branding footer -->
+    <div class="card-footer">
+      <span class="gold-dot"></span>
+      <span class="branding">Teknologi Rekayasa Internet &middot; Sekolah Vokasi UGM</span>
+    </div>
+
+  </div>
+
+  {staticrypt_init}
+</body>
+</html>

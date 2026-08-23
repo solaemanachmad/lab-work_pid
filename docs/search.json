@@ -1,0 +1,529 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Digital Infrastructure Support Lab. Work",
+    "section": "",
+    "text": "Homepage\nThis page contains an outline of the content of this book. You can click on the links to navigate to the corresponding sections.",
+    "crumbs": [
+      "Course Information",
+      "Homepage"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html",
+    "href": "course/syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Course info",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#course-info",
+    "href": "course/syllabus.html#course-info",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Table 1\n\n\n\n\n\n\n\n\n\n\n\n\n\nClass\nDay\nTime\nLocation\n\n\n\n\nLectures\nRI1A1\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nLectures\nRI1A2\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nLectures\nRI1B1\nMonday\n07:15 pm - 10:55 pm\nLab G103\n\n\nLectures\nRI1B2\nMonday\n12:15 pm - 3:55 pm\nLab G103",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#learning-objectives",
+    "href": "course/syllabus.html#learning-objectives",
+    "title": "Syllabus",
+    "section": "Learning objectives",
+    "text": "Learning objectives\nBy the end of the semester, you will be able to…",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#textbooks",
+    "href": "course/syllabus.html#textbooks",
+    "title": "Syllabus",
+    "section": "Textbooks",
+    "text": "Textbooks\nWhile there is no official textbook for the course, we will be assigning readings from the following textbooks.",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#lectures-and-labs",
+    "href": "course/syllabus.html#lectures-and-labs",
+    "title": "Syllabus",
+    "section": "Lectures and labs",
+    "text": "Lectures and labs\nThe goal of both the lectures and the labs is for them to be as interactive as possible. My role as instructor is to introduce you new tools and techniques, but it is up to you to take them and make use of them. A lot of what you do in this course will involve writing code, and coding is a skill that is best learned by doing. Therefore, as much as possible, you will be working on a variety of tasks and activities throughout each lecture and lab. You are expected to attend all lecture and lab sessions and meaningfully contribute to in-class exercises and discussion. Additionally, some lectures will feature [application exercises] that will be graded. In addition to application exercises will be periodic activities help build a learning community. These will be short, fun activities that will help everyone in the class connect throughout the semester.",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#assessment",
+    "href": "course/syllabus.html#assessment",
+    "title": "Syllabus",
+    "section": "Assessment",
+    "text": "Assessment\nAssessment for the course is comprised of six components: labs, exams, projects, and teamwork.\n\nLabs\nIn labs, you will apply the concepts discussed in lecture to various data analysis scenarios, with a focus on the computation. Most lab assignments will be completed in teams, and all team members are expected to contribute equally to the completion of each assignment. You are expected to use the team’s GitHub repository on the course’s GitHub organization as the central platform for collaboration. Commits to this repository will be used as a metric of each team member’s relative contribution for each lab, and there will be periodic peer evaluation on the team collaboration. Lab assignments will be completed using Quarto, correspond to an appropriate GitHub repository, and submitted for grading in Gradescope.\nThe lowest lab grade will be dropped at the end of the semester.\n\n\nExams\nThere will be three, take-home, open-note exams. Through these exams you have the opportunity to demonstrate what you’ve learned in the course thus far. The exams will focus on the conceptual understanding of the content, and they may also include small analysis and computational tasks. The content of the exam will be related to the content in the prepare, practice, and perform assignments. More detail about the exams will be given during the semester.\n\n\nProject",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#grading",
+    "href": "course/syllabus.html#grading",
+    "title": "Syllabus",
+    "section": "Grading",
+    "text": "Grading\nThe final course grade will be calculated as follows:\n\n\n\nTable 2\n\n\n\n\n\n\n\n\n\nCategory\nPercentage\n\n\n\n\nApplication exercises\n3%\n\n\nHomework\n35% (7% x 5)\n\n\nProject\n15%\n\n\nLab\n14% (2.33% x 6)\n\n\nExam 01\n10%\n\n\nExam 02\n10%\n\n\nExam 03\n10%\n\n\nTeamwork\n3%\n\n\n\n\n\n\nThe final letter grade will be determined based on the following thresholds:\n\n\n\nTable 3\n\n\n\n\n\n\n\n\n\nLetter Grade\nFinal Course Grade\n\n\n\n\nA\n&gt;= 93\n\n\nA-\n90 - 92.99\n\n\nB+\n87 - 89.99\n\n\nB\n83 - 86.99\n\n\nB-\n80 - 82.99\n\n\nC+\n77 - 79.99\n\n\nC\n73 - 76.99\n\n\nC-\n70 - 72.99\n\n\nD+\n67 - 69.99\n\n\nD\n63 - 66.99\n\n\nD-\n60 - 62.99\n\n\nF\n&lt; 60",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#five-tips-for-success",
+    "href": "course/syllabus.html#five-tips-for-success",
+    "title": "Syllabus",
+    "section": "Five tips for success",
+    "text": "Five tips for success\nYour success on this course depends very much on you and the effort you put into it. The course has been organized so that the burden of learning is on you. Your TAs and I will help you be providing you with materials and answering questions and setting a pace, but for this to work you must do the following:\n\nComplete all the preparation work before class.\nAsk questions. As often as you can. In class, out of class. Ask me, ask the TAs, ask your friends, ask the person sitting next to you. This will help you more than anything else. If you get a question wrong on an assessment, ask us why. If you’re not sure about the homework, ask. If you hear something on the news that sounds related to what we discussed, ask. If the reading is confusing, ask.\nDo the readings.\nDo the homework and lab.The earlier you start, the better. It’s not enough to just mechanically plow through the exercises. You should ask yourself how these exercises relate to earlier material, and imagine how they might be changed (to make questions for an exam, for example.)\nDon’t procrastinate. If something is confusing to you in Week 2, Week 3 will become more confusing, Week 4 even worse, and eventually you won’t know where to begin asking questions. Don’t let the week end with unanswered questions. But if you find yourself falling behind and not knowing where to begin asking, come to office hours, and let me help you identify a good (re)starting point.",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#course-policies",
+    "href": "course/syllabus.html#course-policies",
+    "title": "Syllabus",
+    "section": "Course policies",
+    "text": "Course policies\n\nAcademic integrity\nTL;DR: Don’t cheat!\nAll students must adhere to the Universitas Gadjah Mada (UGM) Code of Ethics. As a student of the Internet Engineering Technology (Teknologi Rekayasa Internet) program, you commit to upholding a culture of honesty, fairness, and accountability by pledging:\n\nI will not lie, cheat, plagiarize, or steal in my academic endeavors.\nI will conduct myself honorably.\nI will act if this standard is compromised.\n\nYour Responsibilities Regardless of the class format, you must follow all UGM academic policies. This means:\n\nSubmitting your own original work (including programming code).\nProperly citing all sources.\nStrictly following guidelines for group projects.\n\nIgnoring these requirements is a serious violation. If you have any questions about these policies, please contact your Academic Advisor (DPA) or the Head of the Internet Engineering Technology Program (Sekolah Vokasi UGM).\n\n\nLate work policy\nThe due dates for assignments are there to help you keep up with the course material and to ensure the teaching team can provide feedback within a timely manner. We understand that things come up periodically that could make it difficult to submit an assignment by the deadline. Note that the lowest homework and lab assignment will be dropped to accommodate such circumstances.\n\nHomework and labs may be submitted up to 3 days late. There will be a 5% deduction for each 24-hour period the assignment is late.\nThere is no late work accepted for application exercises, since these are designed to help you prepare for labs and homework.\nThe late work policy for exams will be provided with the exam instructions.\nThe late work policy for the project will be provided with the project instructions.\n\n\n\nRegrade request policy\nRegrade requests must be submitted on Gradescope within a week of when an assignment is returned. Regrade requests will be considered if there was an error in the grade calculation or if you feel a correct answer was mistakenly marked as incorrect. Requests to dispute the number of points deducted for an incorrect response will not be considered. Note that by submitting a regrade request, the entire question will be graded which could potentially result in losing points.\nNo grades will be changed after the final project presentations.\n\n\nAttendance policy",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#important-dates",
+    "href": "course/syllabus.html#important-dates",
+    "title": "Syllabus",
+    "section": "Important dates",
+    "text": "Important dates",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/team.html",
+    "href": "course/team.html",
+    "title": "Team",
+    "section": "",
+    "text": "Lecturers\nIr. Ardhi Wicaksono Santoso, S.Kom., M.Cs., IPM. (he/his) is an academic and researcher in the field of information technology. He currently serves as a lecturer in the Internet Engineering Technology program at the Department of Electrical Engineering and Informatics, Vocational College, Universitas Gadjah Mada (UGM). His areas of expertise and research focus on computer networks, artificial intelligence, image processing, embedded systems, and intelligent robotics.\nAchmad Solaeman, S.Tr.T., M.Eng. (he/his) is an academic and lecturer in the Internet Engineering Technology program at the Vocational College, UGM. His expertise lies in Distributed Artificial Intelligence and Network Security, with active research in deep learning applications. He is dedicated to driving technological innovation and shaping future professionals in the networking and AI domains.",
+    "crumbs": [
+      "Course Information",
+      "Team"
+    ]
+  },
+  {
+    "objectID": "course/team.html#lab-assistants",
+    "href": "course/team.html#lab-assistants",
+    "title": "Team",
+    "section": "Lab assistants",
+    "text": "Lab assistants\n\n\n\n\n\n\n\n\n\n\nClass\nPhoto\nNIU\nName\nEmail\n\n\n\n\nRI1B1\n\n1\nAssistant Name 1\nassistant1@mail.ugm.ac.id\n\n\n\n2\nAssistant Name 2\nassistant2@mail.ugm.ac.id\n\n\nRI1B2\n\n535867\nFauzan Febriansyah\nfauzan.febriansyah@mail.ugm.ac.id\n\n\n\n539428\nKalya Andriana\nkalya.andriana@mail.ugm.ac.id\n\n\nRI1A1\n\n5\nAssistant Name 5\nassistant5@mail.ugm.ac.id\n\n\n\n6\nAssistant Name 6\nassistant6@mail.ugm.ac.id\n\n\nRI1A2\n\n556548\nDemas Asyam Setya Nugraha\ndemas.asyam@mail.ugm.ac.id\n\n\n\n555596\nSylvia Disna Nur Azizah\nsylvia.disna@mail.ugm.ac.id",
+    "crumbs": [
+      "Course Information",
+      "Team"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html",
+    "href": "materials/chapter1/spec_measuring.html",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "",
+    "text": "1.1 Objectives\nUpon completing this practicum, students are expected to be able to:",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#objectives",
+    "href": "materials/chapter1/spec_measuring.html#objectives",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "",
+    "text": "Identify and interpret information found on the technical name plate of electrical and electronic devices, including operating voltage, frequency, power consumption, and protection code.\nExplain the technical specifications of electrical and electronic equipment.\nDetermine measurement range settings and instrument modes on measuring devices.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#theoretical-background",
+    "href": "materials/chapter1/spec_measuring.html#theoretical-background",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.2 Theoretical Background",
+    "text": "1.2 Theoretical Background\nEvery electrical or electronic device carries a nameplate (rating plate) that summarises its design limits and safe operating parameters. Reading the nameplate correctly enables engineers and technicians to select the appropriate device, operate it within specification, and comply with regulatory requirements [1].\nKey parameters commonly found on nameplates include:\n\nRated voltage (V) and frequency (Hz) — the supply conditions for which the device was designed. Operating outside these limits can cause overheating, insulation failure, or permanent damage.\nPower rating (W or kVA) — the maximum power the device can continuously consume (loads) or deliver (sources).\nRated current (A) — the maximum permissible continuous operating current.\nProtection code (IP XX) — a two-digit code defined by IEC 60529 [2] indicating the degree of protection of the enclosure against solid particles (first digit, 0–6) and water ingress (second digit, 0–9). For example, IP54 denotes dust-protected and splash-proof.\n\nMeasuring instruments such as multimeters also carry nameplate data specifying measurement ranges, input impedance, and accuracy class — information essential for selecting the correct instrument for a given task.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#equipment-and-materials",
+    "href": "materials/chapter1/spec_measuring.html#equipment-and-materials",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.3 Equipment and Materials",
+    "text": "1.3 Equipment and Materials\n\nComputer, notebook, or mobile device\nInternet connection\nOperating manuals for generators, motors, and analog/digital multimeters",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#procedure",
+    "href": "materials/chapter1/spec_measuring.html#procedure",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.4 Procedure",
+    "text": "1.4 Procedure\nUsing the equipment and materials listed above, locate and document the technical name plates of at least three (3) different models from each of the following device categories:\n\nDigital or analog multimeter\nGenerator set (genset)\nElectric motor\nBattery (accumulator / lead-acid)\n\nFor each device, record all parameters visible on the name plate and in the operating manual. Use the data tables provided in Section 2.5.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#sec-data-specs",
+    "href": "materials/chapter1/spec_measuring.html#sec-data-specs",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.5 Data Recording",
+    "text": "1.5 Data Recording\nRecord your findings in the tables below. Add rows as needed if more than three models are examined per category.\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nMultimeter\n\n\n\n\n\nTable 1.1: Multimeter Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nType (analog / digital)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nFrequency (Hz)\n\n\n\n\n\nPower consumption (W)\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nMeasurement ranges\n\n\n\n\n\nInput impedance (Ω)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nGenerator Set\n\n\n\n\n\nTable 1.2: Generator Set Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power output (kVA / kW)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nPower factor (cos φ)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nFuel type\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nElectric Motor\n\n\n\n\n\nTable 1.3: Electric Motor Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power (kW / HP)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nRated speed (RPM)\n\n\n\n\n\nInsulation class\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nBattery (Accumulator)\n\n\n\n\n\nTable 1.4: Battery (Accumulator) Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nNominal voltage (V)\n\n\n\n\n\nCapacity (Ah)\n\n\n\n\n\nCell type / chemistry\n\n\n\n\n\nCharging voltage (V)\n\n\n\n\n\nMaximum charge current (A)\n\n\n\n\n\nOperating temperature range\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#discussion",
+    "href": "materials/chapter1/spec_measuring.html#discussion",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.6 Discussion",
+    "text": "1.6 Discussion\nFor each device category, discuss the following:\n\nVoltage and frequency — What do the rated voltage and frequency values indicate? What would happen if the device were operated outside its rated range?\nPower rating — What does the power value on the name plate represent? How does it relate to energy consumption or output capability?\nProtection code (IP rating) — Explain the meaning of the IP code found on each device. What do the two digits represent, and what environmental conditions is the device protected against?\nMeasurement range and mode (multimeter) — Explain how to correctly set the measurement range and mode on the multimeters you examined. What risks arise from selecting an incorrect range?\nComparison across models — For each device category, compare the three models you found. What differences in specifications are most significant, and what factors might explain those differences?",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter1/spec_measuring.html#conclusions-and-recommendations",
+    "href": "materials/chapter1/spec_measuring.html#conclusions-and-recommendations",
+    "title": "1  Technical Specifications of Devices and Measuring Instruments",
+    "section": "1.7 Conclusions and Recommendations",
+    "text": "1.7 Conclusions and Recommendations\nPresent the conclusions that can be drawn from your discussion. Address the following points:\n\nWhat key technical parameters should be checked before selecting or operating an electrical device?\nWhat are the practical implications of ignoring name plate specifications?\nProvide one recommendation for best practice when working with each device category examined.\n\n\n\n\n\n[1] International Electrotechnical Commission, “Rotating electrical machines – Part 1: Rating and performance,” IEC, Geneva, Switzerland, IEC 60034-1 Ed. 13, 2017.\n\n\n[2] International Electrotechnical Commission, “Degrees of protection provided by enclosures (IP code),” IEC, Geneva, Switzerland, IEC 60529 Ed. 2.2, 2013.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html",
+    "href": "materials/chapter2/multimeter_resistor.html",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "",
+    "text": "2.1 Objectives\nUpon completing this practicum, students are expected to be able to:",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#objectives",
+    "href": "materials/chapter2/multimeter_resistor.html#objectives",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "",
+    "text": "Understand and explain the functions of electrical measuring instruments and how to use them.\nRead resistor values from colour-band codes.\nMeasure resistor values using a multimeter.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#theoretical-background",
+    "href": "materials/chapter2/multimeter_resistor.html#theoretical-background",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "2.2 Theoretical Background",
+    "text": "2.2 Theoretical Background\n\n2.2.1 Multimeter\nA multimeter is a versatile instrument that combines voltmeter, ammeter, and ohmmeter functions in a single device. The analogue type uses a moving-coil mechanism whose needle deflection is proportional to the measured quantity [1]. Before each resistance measurement, the instrument must be zero-adjusted: short the probes and rotate the zero-ohm knob until the needle rests exactly at 0 Ω. This step compensates for internal battery voltage variation and must be repeated whenever the range selector is changed.\n\n\n2.2.2 Resistors and the Colour-Band Code\nA resistor is a passive component that limits the flow of electric current according to Ohm’s Law (\\(V = IR\\)). Its resistance value is encoded using the IEC 60062 colour-band system, in which each colour represents a digit or multiplier [1]:\n\n\n\nColour\nDigit\nMultiplier\n\n\n\n\nBlack\n0\n×1\n\n\nBrown\n1\n×10\n\n\nRed\n2\n×100\n\n\nOrange\n3\n×1 k\n\n\nYellow\n4\n×10 k\n\n\nGreen\n5\n×100 k\n\n\nBlue\n6\n×1 M\n\n\nViolet\n7\n×10 M\n\n\nGold\n—\n×0.1\n\n\nSilver\n—\n×0.01\n\n\n\nFor a four-band resistor: bands 1–2 are significant digits, band 3 is the multiplier, and band 4 is the tolerance. Five-band resistors add a third significant digit before the multiplier.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#equipment-and-materials",
+    "href": "materials/chapter2/multimeter_resistor.html#equipment-and-materials",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "2.3 Equipment and Materials",
+    "text": "2.3 Equipment and Materials\nThe following equipment and materials are required for this practicum:\n\nElectrical measuring instruments: ohmmeter, ammeter, voltmeter (analogue multimeter).\nColour-band resistors (assorted values).\nChalk resistor board.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#procedure",
+    "href": "materials/chapter2/multimeter_resistor.html#procedure",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "2.4 Procedure",
+    "text": "2.4 Procedure\n\n1) Multimeter Calibration2) Identifying Resistor Values from Colour Bands3) Measuring Resistor Values\n\n\n\nConnect the probes to the multimeter — the red probe to the positive terminal and the black probe to the negative (COM) terminal.\nSet the multimeter mode to resistance measurement at ×10.\nTouch the positive and negative probes together until the needle deflects to the right.\nIf the needle does not point to zero, turn the zero-adjustment knob on the front panel until the needle rests exactly at zero.\nSwitch the multimeter mode to resistance measurement at ×1.\nRepeat steps 3 and 4.\n\n\n\n\nFifteen resistors with different values have been provided. Identify the colour of each band on every resistor and read its resistance value.\nA chalk resistor board has also been provided. Identify the meaning of each label, determine the resistance value, and add any additional notes where applicable.\n\n\n\n\nFor each colour-band resistor, measure its resistance using the multimeter.\nSet the measurement mode to ×1, ×10, ×1k, and ×10k in turn, and record the needle reading for each mode.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#sec-data-specs",
+    "href": "materials/chapter2/multimeter_resistor.html#sec-data-specs",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "2.5 Data Recording",
+    "text": "2.5 Data Recording\nRecord your findings in the tables below. Add rows as needed if more than three models are examined per category.\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nMultimeter\n\n\n\n\n\nTable 2.1: Multimeter Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nType (analog / digital)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nFrequency (Hz)\n\n\n\n\n\nPower consumption (W)\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nMeasurement ranges\n\n\n\n\n\nInput impedance (Ω)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nGenerator Set\n\n\n\n\n\nTable 2.2: Generator Set Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power output (kVA / kW)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nPower factor (cos φ)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nFuel type\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nElectric Motor\n\n\n\n\n\nTable 2.3: Electric Motor Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power (kW / HP)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nRated speed (RPM)\n\n\n\n\n\nInsulation class\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nBattery (Accumulator)\n\n\n\n\n\nTable 2.4: Battery (Accumulator) Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nNominal voltage (V)\n\n\n\n\n\nCapacity (Ah)\n\n\n\n\n\nCell type / chemistry\n\n\n\n\n\nCharging voltage (V)\n\n\n\n\n\nMaximum charge current (A)\n\n\n\n\n\nOperating temperature range\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter2/multimeter_resistor.html#discussion",
+    "href": "materials/chapter2/multimeter_resistor.html#discussion",
+    "title": "2  Introduction to the Multimeter and Resistors",
+    "section": "2.6 Discussion",
+    "text": "2.6 Discussion\n\n\n\n\n[1] T. L. Floyd, Electronics fundamentals: Circuits, devices, and applications, 8th ed. Upper Saddle River, NJ: Pearson Prentice Hall, 2010.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html",
+    "href": "materials/chapter3/basic_components.html",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "",
+    "text": "3.1 Objectives\nUpon completing this practicum, students are expected to be able to:",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html#objectives",
+    "href": "materials/chapter3/basic_components.html#objectives",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "",
+    "text": "Read the rated values of capacitors, inductors, and diodes.\nIdentify the types of capacitors, inductors, and diodes.\nMeasure capacitance and inductance, and test diodes.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html#theoretical-background",
+    "href": "materials/chapter3/basic_components.html#theoretical-background",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "3.2 Theoretical Background",
+    "text": "3.2 Theoretical Background\n\n3.2.1 Capacitors\nA capacitor stores electric charge in the electric field between two conducting plates separated by a dielectric material. Its capacitance \\(C\\) (farads, F) is determined by plate area, plate separation, and the permittivity of the dielectric. Capacitors are classified by their dielectric type — ceramic, polyester film, electrolytic (ELCO), tantalum, and others. Electrolytic capacitors are polarised and must always be connected with correct polarity; reversal can cause rupture or fire [1].\nCapacitor values may be printed directly (e.g. 100 µF 25 V) or encoded as a three-digit numeric code where the first two digits are significant figures and the third is the power-of-ten multiplier in picofarads (e.g. 104 = 10 × 10⁴ pF = 100 nF).\n\n\n3.2.2 Inductors\nAn inductor stores energy in the magnetic field generated by current flowing through a coil of wire. Its inductance \\(L\\) (henries, H) depends on the number of turns, core material, and coil geometry. Values may be marked using a colour-band system analogous to resistors or printed on the body in SI notation [1].\n\n\n3.2.3 Diodes\nA diode is a two-terminal semiconductor device that permits current to flow primarily in one direction. It is formed by joining a p-type and an n-type semiconductor at a p–n junction [2]. Essential parameters are:\n\nThreshold voltage (\\(V_{th}\\)) — the minimum forward voltage required for significant conduction (~0.3 V for germanium, ~0.7 V for silicon).\nForward bias — anode more positive than cathode; the diode conducts and \\(I_F\\) flows.\nReverse bias — cathode more positive than anode; the diode blocks current and only a small leakage current \\(I_R\\) flows.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html#equipment-and-materials",
+    "href": "materials/chapter3/basic_components.html#equipment-and-materials",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "3.3 Equipment and Materials",
+    "text": "3.3 Equipment and Materials\nThe following equipment and materials are required for this practicum:\n\nAnalogue multimeter (UX960TR)\nLCR meter\nInternet connection\nElectrical component trainer board",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html#procedure",
+    "href": "materials/chapter3/basic_components.html#procedure",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "3.4 Procedure",
+    "text": "3.4 Procedure\n\n1) Value Identification2) Capacitor Measurement3) Inductor Measurement4) Analogue Multimeter Calibration5) Diode Testing\n\n\n\nIdentify the 10 capacitors provided and record the value read from each.\nIdentify the 5 inductors provided and record the value read from each.\nIdentify the 5 diodes provided. Record the code printed on each diode body, then look up the semiconductor material (silicon / germanium) and the threshold voltage.\n\n\n\n\nSet the LCR meter selector switch to the inductance / capacitance position (L/C).\nConnect the red probe to the + terminal and the black probe to the − terminal.\nSelect one capacitor and connect it to the probes.\n\n\n\n\n\n\n\nImportant\n\n\n\nElectrolytic (ELCO) capacitors are polarised — connecting them with reversed polarity will damage both the component and the instrument.\n\n\n\nRotate the range knob through the capacitance (C) settings (2 nF → 20 nF → 200 nF → 2 µF → 20 µF → 200 µF) and record the reading at each range.\nCircle the measurement that is closest to the nameplate value, then calculate the percentage error.\n\n\n\n\nSet the LCR meter selector switch to the inductance / capacitance position (L/C).\nConnect the red probe to the + terminal and the black probe to the − terminal.\nSelect one inductor and connect it to the probes.\nRotate the range knob through the inductance (L) settings (2 mH → 20 mH → 200 mH → 2 H → 20 H) and record the reading at each range.\nCircle the measurement that is closest to the nameplate value, then calculate the percentage error.\n\n\n\n\nInsert the probe cables into the correct terminals.\nRotate the selector knob to the resistance measurement position ×1.\nShort the two probes together and confirm the needle deflects to 0 (far right).\nIf the needle does not point to zero, adjust the zero-ohm adjustment knob until it does.\n\n\n\n\nSet the multimeter selector to the appropriate current range:\n\n\n\nTable 3.1\n\n\n\n\n\n\n\n\n\nRange setting\nCurrent scale\n\n\n\n\n1K\n0 – 150 µA\n\n\n×100\n0 – 1.5 mA\n\n\n×10\n1 – 15 mA\n\n\n×1\n0 – 150 mA\n\n\n\n\n\n\nConnect the diode to the test probes:\n\nForward bias (IF): connect terminal N to the diode anode (+) and terminal P to the diode cathode (−).\nReverse bias (IR): reverse the probe connections.\n\nRead IF and IR on the LI scale.\nRead the forward voltage of the diode on the LV scale for both IF and IR conditions.\nRecord all observations in the data table.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter3/basic_components.html#sec-data-components",
+    "href": "materials/chapter3/basic_components.html#sec-data-components",
+    "title": "3  Introduction to Basic Electronic Components",
+    "section": "3.5 Data Recording",
+    "text": "3.5 Data Recording\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nCapacitor\n\n\n\n\n\nTable 3.2: Capacitor Identification and Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapacitance Measurement\n\n\n\n\nNo.\nLabel\nType\nNameplate\n2 nF\n20 nF\n200 nF\n2 µF\n20 µF\n200 µF\nError (%)\n\n\n\n\nC1\n\n\n\n\n\n\n\n\n\n\n\n\nC2\n\n\n\n\n\n\n\n\n\n\n\n\nC3\n\n\n\n\n\n\n\n\n\n\n\n\nC4\n\n\n\n\n\n\n\n\n\n\n\n\nC5\n\n\n\n\n\n\n\n\n\n\n\n\nC6\n\n\n\n\n\n\n\n\n\n\n\n\nC7\n\n\n\n\n\n\n\n\n\n\n\n\nC8\n\n\n\n\n\n\n\n\n\n\n\n\nC9\n\n\n\n\n\n\n\n\n\n\n\n\nC10\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nInductor\n\n\n\n\n\nTable 3.3: Inductor Identification and Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nInductance Measurement\n\n\n\n\nNo.\nColour Band / Label\nNameplate\n2 mH\n20 mH\n200 mH\n2 H\n20 H\nError (%)\n\n\n\n\nL1\n\n\n\n\n\n\n\n\n\n\nL2\n\n\n\n\n\n\n\n\n\n\nL3\n\n\n\n\n\n\n\n\n\n\nL4\n\n\n\n\n\n\n\n\n\n\nL5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nDiode\n\n\n\n\n\nTable 3.4: Diode Testing\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nVoltage\n\n\nCurrent\n\n\n\nNo.\nSerial No.\nType & Material\nVth\nVF\nVR\nIF\nIR\n\n\n\n\nD1\n\n\n\n\n\n\n\n\n\nD2\n\n\n\n\n\n\n\n\n\nD3\n\n\n\n\n\n\n\n\n\nD4\n\n\n\n\n\n\n\n\n\nD5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\n\n\n[1] T. L. Floyd, Electronics fundamentals: Circuits, devices, and applications, 8th ed. Upper Saddle River, NJ: Pearson Prentice Hall, 2010.\n\n\n[2] R. L. Boylestad and L. Nashelsky, Electronic devices and circuit theory, 11th ed. Upper Saddle River, NJ: Pearson, 2013.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Introduction to Basic Electronic Components</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html",
+    "href": "materials/chapter4/volt_measurement.html",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "",
+    "text": "4.1 Objectives\nUpon completing this practicum, students are expected to be able to:",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html#objectives",
+    "href": "materials/chapter4/volt_measurement.html#objectives",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "",
+    "text": "Assemble simple DC and AC circuits.\nMeasure the DC source voltage and voltage drops across components using a multimeter and demonstrate the results.\nMeasure the AC source voltage and voltage drops across components using a multimeter and demonstrate the results.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html#theoretical-background",
+    "href": "materials/chapter4/volt_measurement.html#theoretical-background",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "4.2 Theoretical Background",
+    "text": "4.2 Theoretical Background\nKirchhoff’s Voltage Law (KVL) states that the algebraic sum of all voltages around any closed loop in a circuit equals zero [1]. For a series circuit, this means:\n\\[V_{in} = V_{R1} + V_{R2}\\]\nAs an example, consider a 9 V input connected to two series resistors R₁ = 3 Ω and R₂ = 6 Ω. The current flowing through the circuit is:\n\\[I = \\frac{V_{in}}{R_{tot}} = \\frac{V_{in}}{R_1 + R_2} = \\frac{9\\text{ V}}{3\\text{ Ω} + 6\\text{ Ω}} = 1\\text{ A}\\]\nThe voltage across R₁ is:\n\\[V_{R1} = I \\cdot R_1 = 1\\text{ A} \\times 3\\text{ Ω} = 3\\text{ V}\\]\nThe voltage across R₂ is:\n\\[V_{R2} = I \\cdot R_2 = 1\\text{ A} \\times 6\\text{ Ω} = 6\\text{ V}\\]\nThis confirms \\(V_{in} = V_{R1} + V_{R2} = 3\\text{ V} + 6\\text{ V} = 9\\text{ V}\\), consistent with KVL. The output voltage \\(V_{out}\\) across R₂ can be expressed as the voltage divider formula [2]:\n\\[V_{out} = V_{R2} = \\frac{R_2}{R_1 + R_2} \\cdot V_{in}\\]\nSimilarly, the voltage across R₁:\n\\[V_{R1} = \\frac{R_1}{R_1 + R_2} \\cdot V_{in}\\]",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html#equipment-and-materials",
+    "href": "materials/chapter4/volt_measurement.html#equipment-and-materials",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "4.3 Equipment and Materials",
+    "text": "4.3 Equipment and Materials\nThe following equipment and materials are required for this practicum:\n\nAnalogue multimeter (Heles UX-960TR)\nResistors (assorted)\nJumper wires\nBreadboard\nDC and AC power supply",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html#procedure",
+    "href": "materials/chapter4/volt_measurement.html#procedure",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "4.4 Procedure",
+    "text": "4.4 Procedure\n\n1) Preparation2) DC Voltage Measurement3) AC Voltage Measurement\n\n\n\nCalibrate the multimeter before use.\nSelect 10 resistors and record their resistance values in Table 4.1.\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nWhen measuring voltage, the multimeter is connected in parallel with the component under test.\n\n\n\nSet the selector knob to the DCV position at the 10 DCV range.\nAssemble the circuit as shown in Figure 4.1.\nApply a 10 V DC input voltage.\nVary the values of Rₐ and R_b, then measure and record the voltages as specified in Table 4.2.\nIf the reading is too small, reduce the range until the needle deflects visibly. If the needle moves to the left, the probes are reversed — swap their polarity.\n\n\n\n\n\n\n\nFigure 4.1: DC voltage measurement circuit\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nWhen measuring AC voltage, polarity does not need to be observed — the probes may be connected in either orientation.\n\n\n\nSet the selector knob to the ACV position at the 10 ACV range.\nAssemble the circuit as shown in Figure 4.2.\nApply a 9 V AC input voltage.\nVary the values of Rₐ and R_b, then measure and record the voltages as specified in Table 4.3.\n\n\n\n\n\n\n\nFigure 4.2: AC voltage measurement circuit",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter4/volt_measurement.html#sec-data-voltage",
+    "href": "materials/chapter4/volt_measurement.html#sec-data-voltage",
+    "title": "4  DC and AC Voltage Measurement Using a Multimeter",
+    "section": "4.5 Data Recording",
+    "text": "4.5 Data Recording\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nResistor\n\n\n\n\n\nTable 4.1: Resistor Selection\n\n\n\n\n\n\nR\nResistance\nR\nResistance\n\n\n\n\nR1\n\nR6\n\n\n\nR2\n\nR7\n\n\n\nR3\n\nR8\n\n\n\nR4\n\nR9\n\n\n\nR5\n\nR10\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nDC Voltage\n\n\n\n\n\nTable 4.2: DC Voltage Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistor\n\n\nVoltage Measurement\n\n\nVoltage Calculation\n\n\n\n\nNo.\nRa\nRb\nLargest R\nVAB\nVBC\nVAC\nVAB\nVBC\nVAC\nError (%)\n\n\n\n\n1\nR1\nR6\n\n\n\n\n\n\n\n\n\n\n2\nR2\nR7\n\n\n\n\n\n\n\n\n\n\n3\nR3\nR8\n\n\n\n\n\n\n\n\n\n\n4\nR4\nR9\n\n\n\n\n\n\n\n\n\n\n5\nR5\nR10\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nAC Voltage\n\n\n\n\n\nTable 4.3: AC Voltage Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistor\n\n\nVoltage Measurement\n\n\nVoltage Calculation\n\n\n\n\nNo.\nRa\nRb\nLargest R\nVAB\nVBC\nVAC\nVAB\nVBC\nVAC\nError (%)\n\n\n\n\n1\nR1\nR6\n\n\n\n\n\n\n\n\n\n\n2\nR2\nR7\n\n\n\n\n\n\n\n\n\n\n3\nR3\nR8\n\n\n\n\n\n\n\n\n\n\n4\nR4\nR9\n\n\n\n\n\n\n\n\n\n\n5\nR5\nR10\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\n\n\n[1] C. K. Alexander and M. N. O. Sadiku, Fundamentals of electric circuits, 6th ed. New York: McGraw-Hill, 2017.\n\n\n[2] W. H. Hayt, J. E. Kemmerly, and S. M. Durbin, Engineering circuit analysis, 8th ed. New York: McGraw-Hill, 2012.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>DC and AC Voltage Measurement Using a Multimeter</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html",
+    "href": "materials/chapter5/electric_measurement.html",
+    "title": "5  Electric Current Measurement",
+    "section": "",
+    "text": "5.1 Objectives",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#objectives",
+    "href": "materials/chapter5/electric_measurement.html#objectives",
+    "title": "5  Electric Current Measurement",
+    "section": "",
+    "text": "Assemble simple DC and AC circuits for current measurement.\nMeasure the DC source current and current through components using analogue and digital multimeters, and demonstrate the results.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#theoretical-background",
+    "href": "materials/chapter5/electric_measurement.html#theoretical-background",
+    "title": "5  Electric Current Measurement",
+    "section": "5.2 Theoretical Background",
+    "text": "5.2 Theoretical Background\nKirchhoff’s Current Law (KCL) states that the algebraic sum of all currents at any node equals zero — equivalently, the total current entering a node equals the total current leaving it [1]:\n\\[\\sum I_{in} = \\sum I_{out}\\]\nThis law governs current distribution in all circuit configurations used in this practicum.\nSeries circuit — components are connected end-to-end in a single path. Because there is only one current path, the current is identical through every element:\n\\[I_{total} = I_{R1} = I_{R2} = \\cdots\\]\nParallel circuit — components share the same pair of terminals. Current divides among the branches according to their resistance; the total supply current equals the sum of branch currents:\n\\[I_{total} = I_{R1} + I_{R2} + \\cdots = V \\left(\\frac{1}{R_1} + \\frac{1}{R_2} + \\cdots\\right)\\]\nThe current through any branch \\(R_n\\) follows the current divider rule [2]:\n\\[I_{Rn} = \\frac{R_{eq}}{R_n} \\cdot I_{total}\\]\nwhere \\(R_{eq}\\) is the equivalent parallel resistance.\nSeries-parallel circuit — a combination of both topologies. Analysis proceeds by first reducing parallel branches to their equivalent resistance, then applying series rules to the simplified network.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#equipment-and-materials",
+    "href": "materials/chapter5/electric_measurement.html#equipment-and-materials",
+    "title": "5  Electric Current Measurement",
+    "section": "5.3 Equipment and Materials",
+    "text": "5.3 Equipment and Materials\n\nAnalogue multimeter (UX960TR)\nDC power supply\nResistors (assorted)\nBreadboard\nJumper wires",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#procedure",
+    "href": "materials/chapter5/electric_measurement.html#procedure",
+    "title": "5  Electric Current Measurement",
+    "section": "5.4 Procedure",
+    "text": "5.4 Procedure\n\n1) Simple Circuit2) Series Circuit3) Parallel Circuit4) Series-Parallel Circuit\n\n\n\nAssemble the circuit shown in Figure 5.1 with one resistor value.\nTo measure current, the ammeter is connected in series.\nRead and record the current measurement in Table 5.1.\nRepeat for 9 different resistors.\n\n\n\n\n\n\n\nFigure 5.1: Simple current measurement circuit\n\n\n\n\n\n\nAssemble the circuit shown in Figure 5.2 using two resistors connected in series.\nRead the current through R₁ and R₂ and record in Table 5.2.\nRepeat for 4 different resistor pairs.\n\n\n\n\n\n\n\nFigure 5.2: Series circuit for current measurement\n\n\n\n\n\n\nAssemble the circuit shown in Figure 5.3 using two resistors connected in parallel.\nRead the current through R₁ and R₂ and record in Table 5.3.\nRepeat for 4 different resistor pairs.\n\n\n\n\n\n\n\nFigure 5.3: Parallel circuit for current measurement\n\n\n\n\n\n\nAssemble the circuit shown in Figure 5.4 using resistors arranged in a series-parallel configuration.\nRead the current through R₁, R₂, R₃, and R₄ and record in Table 5.4.\nRepeat for 4 different resistor combinations.\n\n\n\n\n\n\n\nFigure 5.4: Series-parallel circuit for current measurement",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#discussion-questions",
+    "href": "materials/chapter5/electric_measurement.html#discussion-questions",
+    "title": "5  Electric Current Measurement",
+    "section": "5.5 Discussion Questions",
+    "text": "5.5 Discussion Questions\n\nWhat is the correct position of the ammeter when measuring current?\nWhat is the characteristic of current in a series circuit?\nWhat is the characteristic of current in a parallel circuit?\n\n\n\n\n\n\n\nNoteLab Report Note\n\n\n\nIn your lab report, calculate the theoretical current for selected observations and compare with measured values, then compute the percentage error. Include at least 3 sample calculations for 5.1 and at least 1 sample calculation each for 5.2, 5.3, and 5.4.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "materials/chapter5/electric_measurement.html#sec-data-electric",
+    "href": "materials/chapter5/electric_measurement.html#sec-data-electric",
+    "title": "5  Electric Current Measurement",
+    "section": "5.6 Data Recording",
+    "text": "5.6 Data Recording\n\n\n  \n    Day / Date\n    :\n    ___________________________________\n \n    Group\n    :\n    ___________________________________\n \n    Members\n    :\n    \n      1) _________________________________\n      2) _________________________________\n      3) _________________________________\n    \n  \n\n\nSimple Circuit\n\n\n\n\n\nTable 5.1: Simple Circuit Current Measurement\n\n\n\n\n\n\nNo.\nResistor Value\nCurrent\n\n\n\n\n1\n\n\n\n\n2\n\n\n\n\n3\n\n\n\n\n4\n\n\n\n\n5\n\n\n\n\n6\n\n\n\n\n7\n\n\n\n\n8\n\n\n\n\n9\n\n\n\n\n10\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nSeries Circuit\n\n\n\n\n\nTable 5.2: Series Circuit Current Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistor Value\n\n\nCurrent\n\n\n\nNo.\nR1\nR2\nR1\nR2\n\n\n\n\n1\n\n\n\n\n\n\n2\n\n\n\n\n\n\n3\n\n\n\n\n\n\n4\n\n\n\n\n\n\n5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nParallel Circuit\n\n\n\n\n\nTable 5.3: Parallel Circuit Current Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistor Value\n\n\nCurrent\n\n\n\nNo.\nR1\nR2\nR1\nR2\n\n\n\n\n1\n\n\n\n\n\n\n2\n\n\n\n\n\n\n3\n\n\n\n\n\n\n4\n\n\n\n\n\n\n5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nSeries-Parallel Circuit\n\n\n\n\n\nTable 5.4: Series-Parallel Circuit Current Measurement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistor Value\n\n\nCurrent\n\n\n\nNo.\nR1\nR2\nR3\nR4\nR1\nR2\nR3\nR4\n\n\n\n\n1\n\n\n\n\n\n\n\n\n\n\n2\n\n\n\n\n\n\n\n\n\n\n3\n\n\n\n\n\n\n\n\n\n\n4\n\n\n\n\n\n\n\n\n\n\n5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\n\n\n[1] C. K. Alexander and M. N. O. Sadiku, Fundamentals of electric circuits, 6th ed. New York: McGraw-Hill, 2017.\n\n\n[2] W. H. Hayt, J. E. Kemmerly, and S. M. Durbin, Engineering circuit analysis, 8th ed. New York: McGraw-Hill, 2012.",
+    "crumbs": [
+      "Weekly materials",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Electric Current Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "[1] T.\nL. Floyd, Electronics fundamentals: Circuits, devices, and\napplications, 8th ed. Upper Saddle River, NJ: Pearson Prentice\nHall, 2010.\n\n\n[2] R.\nL. Boylestad and L. Nashelsky, Electronic devices and circuit\ntheory, 11th ed. Upper Saddle River, NJ: Pearson, 2013.\n\n\n[3] C.\nK. Alexander and M. N. O. Sadiku, Fundamentals of electric\ncircuits, 6th ed. New York: McGraw-Hill, 2017.\n\n\n[4] W.\nH. Hayt, J. E. Kemmerly, and S. M. Durbin, Engineering circuit\nanalysis, 8th ed. New York: McGraw-Hill, 2012.\n\n\n[5] International Electrotechnical Commission,\n“Degrees of protection provided by enclosures (IP\ncode),” IEC, Geneva, Switzerland, IEC 60529 Ed. 2.2, 2013.\n\n\n[6] International Electrotechnical Commission,\n“Rotating electrical machines – Part 1: Rating and\nperformance,” IEC, Geneva, Switzerland, IEC 60034-1 Ed. 13,\n2017.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]
