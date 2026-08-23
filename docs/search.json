@@ -4,10 +4,10 @@
     "href": "index.html",
     "title": "Digital Infrastructure Support Lab. Work",
     "section": "",
-    "text": "Homepage\nThis page contains an outline of the content of this book. You can click on the links to navigate to the corresponding sections.",
+    "text": "Overview\nThis page contains an outline of the content of this book. You can click on the links to navigate to the corresponding sections.",
     "crumbs": [
       "Course Information",
-      "Homepage"
+      "Overview"
     ]
   },
   {
@@ -44,6 +44,17 @@
     ]
   },
   {
+    "objectID": "course/syllabus.html#topics",
+    "href": "course/syllabus.html#topics",
+    "title": "Syllabus",
+    "section": "Topics",
+    "text": "Topics\nEach session comprises 2 × 50 min synchronous lecture, 2 × 60 min structured assignments, and 2 × 60 min independent study.\n\n\n\nTable 2: Course Topics\n\n\n\n\n\n\n\n\n\n\nLearning Materials\nMethod\nSessions\n\n\n\n\nAnalog Multimeter, Digital Multimeter\nLecture\n6\n\n\nResistors, Capacitors, Inductors, Diodes\nLecture\n1\n\n\nSeries/Parallel Circuits, Kirchhoff’s Voltage & Current Laws, Thevenin’s & Norton’s Theorems\nLecture\n5\n\n\nElectrical Conductor Types, Current-Carrying Capacity\nLecture\n2",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
     "objectID": "course/syllabus.html#textbooks",
     "href": "course/syllabus.html#textbooks",
     "title": "Syllabus",
@@ -70,7 +81,7 @@
     "href": "course/syllabus.html#assessment",
     "title": "Syllabus",
     "section": "Assessment",
-    "text": "Assessment\nAssessment for the course is comprised of 3 components: Weekly Reports, Exams, and Projects.\n\nWeekly ReportsExamsProject\n\n\nWeekly reports are designed to assess your understanding of the course material and your ability to apply it to practical scenarios. Each week, you will be required to submit a report that summarizes your findings, analyses, and conclusions based on the lab activities and assignments completed during that week.\n\n\nThere will be two, mid exam and final exam, consisting of multiple-choice questions, short answer questions, or maybe even take-home assignments.\n\n\nIn the end of the semester, you will make groups of 3-4 students to work on a project. The project will require you to apply the knowledge and skills you have acquired throughout the course to design and implement a solution to a real-world problem related to digital infrastructure support. The project will be graded based on the quality of the solution, the effectiveness of the implementation, and the clarity of the presentation.",
+    "text": "Assessment\nAssessment for the course is comprised of 3 components: Weekly Reports, Exams, and Projects.\n\n1) Weekly Reports2) Exams3) Project\n\n\nWeekly reports are designed to assess your understanding of the course material and your ability to apply it to practical scenarios. Each week, you will be required to submit a report that summarizes your findings, analyses, and conclusions based on the lab activities and assignments completed during that week.\n\n\nThere will be two, mid exam and final exam, consisting of multiple-choice questions, short answer questions, or maybe even take-home assignments.\n\n\nIn the end of the semester, you will make groups of 3-4 students to work on a project. The project will require you to apply the knowledge and skills you have acquired throughout the course to design and implement a solution to a real-world problem related to digital infrastructure support. The project will be graded based on the quality of the solution, the effectiveness of the implementation, and the clarity of the presentation.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -81,7 +92,7 @@
     "href": "course/syllabus.html#grading",
     "title": "Syllabus",
     "section": "Grading",
-    "text": "Grading\nThe final course grade will be calculated as follows:\n\n\n\nTable 2: Grading for Final Course\n\n\n\n\n\n\n\n\n\nCategory\nPercentage\n\n\n\n\nWeekly Reports\n40% (4% x 10)\n\n\nProject\n17%\n\n\nPresence\n10%\n\n\nMid Exam\n15%\n\n\nFinal Exam\n15%\n\n\nTeamwork\n3%\n\n\n\n\n\n\nThe final letter grade will be determined based on the following thresholds:\n\n\n\nTable 3: Final Letter Grades\n\n\n\n\n\n\n\n\n\nLetter Grade\nFinal Course Grade\n\n\n\n\nA\n&gt;= 93\n\n\nA-\n90 - 92.99\n\n\nB+\n87 - 89.99\n\n\nB\n83 - 86.99\n\n\nB-\n80 - 82.99\n\n\nC+\n77 - 79.99\n\n\nC\n73 - 76.99\n\n\nC-\n70 - 72.99\n\n\nD+\n67 - 69.99\n\n\nD\n63 - 66.99\n\n\nD-\n60 - 62.99\n\n\nE\n&lt; 60",
+    "text": "Grading\nThe final course grade will be calculated as follows:\n\n\n\nTable 3: Grading for Final Course\n\n\n\n\n\n\n\n\n\nCategory\nPercentage\n\n\n\n\nWeekly Reports\n40% (4% x 10)\n\n\nProject\n17%\n\n\nPresence\n10%\n\n\nMid Exam\n15%\n\n\nFinal Exam\n15%\n\n\nTeamwork\n3%\n\n\n\n\n\n\nThe final letter grade will be determined based on the following thresholds:\n\n\n\nTable 4: Final Letter Grades\n\n\n\n\n\n\n\n\n\nLetter Grade\nFinal Course Grade\n\n\n\n\nA\n&gt;= 93\n\n\nA-\n90 - 92.99\n\n\nB+\n87 - 89.99\n\n\nB\n83 - 86.99\n\n\nB-\n80 - 82.99\n\n\nC+\n77 - 79.99\n\n\nC\n73 - 76.99\n\n\nC-\n70 - 72.99\n\n\nD+\n67 - 69.99\n\n\nD\n63 - 66.99\n\n\nD-\n60 - 62.99\n\n\nE\n&lt; 60",
     "crumbs": [
       "Course Information",
       "Syllabus"

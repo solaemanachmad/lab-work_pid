@@ -6,14 +6,14 @@ number-sections: false
 
 ## Course info
 
-|          | Class | Day     | Time                | Location |
-|----------|-------|---------|---------------------|----------|
-| Practicum| RI1A1 | Tuesday | 12:15 pm - 3:55 pm  | Lab G103 |
-| Practicum| RI1A2 | Tuesday | 12:15 pm - 3:55 pm  | Lab G103 |
-| Practicum| RI1B1 | Monday  | 07:15 pm - 10:55 pm | Lab G103 |
-| Practicum| RI1B2 | Monday  | 12:15 pm - 3:55 pm  | Lab G103 |
+|           | Class | Day     | Time                | Location |
+|-----------|-------|---------|---------------------|----------|
+| Practicum | RI1A1 | Tuesday | 12:15 pm - 3:55 pm  | Lab G103 |
+| Practicum | RI1A2 | Tuesday | 12:15 pm - 3:55 pm  | Lab G103 |
+| Practicum | RI1B1 | Monday  | 07:15 pm - 10:55 pm | Lab G103 |
+| Practicum | RI1B2 | Monday  | 12:15 pm - 3:55 pm  | Lab G103 |
 
-: Schedule of the Course {#tbl-course-info tbl-colwidths="[20,10,20,30,20]"}
+: Schedule of the Course {#tbl-course-info tbl-colwidths="\[20,10,20,30,20\]"}
 
 ## Learning objectives
 
@@ -24,6 +24,19 @@ By the end of the semester, you will be able to...
 -   Construct functional Direct Current (DC) circuits in accordance with technical schematics.
 -   Determine appropriate conductor sizes and safety ratings for electrical installations supporting IT infrastructure.
 
+## Topics
+
+Each session comprises **2 × 50 min** synchronous lecture, **2 × 60 min** structured assignments, and **2 × 60 min** independent study.
+
+| Learning Materials | Method | Sessions |
+|---|---|:---:|
+| Analog Multimeter, Digital Multimeter | Lecture | 6 |
+| Resistors, Capacitors, Inductors, Diodes | Lecture | 1 |
+| Series/Parallel Circuits, Kirchhoff's Voltage & Current Laws, Thevenin's & Norton's Theorems | Lecture | 5 |
+| Electrical Conductor Types, Current-Carrying Capacity | Lecture | 2 |
+
+: Course Topics {#tbl-topics tbl-colwidths="\[50,30,20\]"}
+
 ## Textbooks
 
 While there is no official textbook for the course, we will be assigning readings from the following textbook.
@@ -32,40 +45,40 @@ While there is no official textbook for the course, we will be assigning reading
 
 ## Labs
 
-The goal of the labs is to provide you with the knowledge and skills necessary to complete the assignments and exams. The labs will provide hands-on experience with the practical applications of the concepts learned in class. You are expected to attend the labs, as they are integral to your success in this course. 
+The goal of the labs is to provide you with the knowledge and skills necessary to complete the assignments and exams. The labs will provide hands-on experience with the practical applications of the concepts learned in class. You are expected to attend the labs, as they are integral to your success in this course.
 
 ## Assessment
 
 Assessment for the course is comprised of 3 components: Weekly Reports, Exams, and Projects.
 
-::: {.panel-tabset}
-
-### Weekly Reports
+::: panel-tabset
+### 1) Weekly Reports
 
 Weekly reports are designed to assess your understanding of the course material and your ability to apply it to practical scenarios. Each week, you will be required to submit a report that summarizes your findings, analyses, and conclusions based on the lab activities and assignments completed during that week.
 
-### Exams
+### 2) Exams
 
 There will be two, mid exam and final exam, consisting of multiple-choice questions, short answer questions, or maybe even take-home assignments.
 
-### Project
-In the end of the semester, you will make groups of 3-4 students to work on a project. The project will require you to apply the knowledge and skills you have acquired throughout the course *to design and implement a solution to a real-world problem* related to digital infrastructure support. The project will be graded based on the quality of the solution, the effectiveness of the implementation, and the clarity of the presentation.
+### 3) Project
 
+In the end of the semester, you will make groups of 3-4 students to work on a project. The project will require you to apply the knowledge and skills you have acquired throughout the course *to design and implement a solution to a real-world problem* related to digital infrastructure support. The project will be graded based on the quality of the solution, the effectiveness of the implementation, and the clarity of the presentation.
 :::
 
 ## Grading
 
 The final course grade will be calculated as follows:
 
-| Category              | Percentage      |
-|-----------------------|-----------------|
-| Weekly Reports        | 40% (4% x 10)   |
-| Project               | 17%             |
-| Presence              | 10%             |
-| Mid Exam              | 15%             |
-| Final Exam            | 15%             |
-| Teamwork              | 3%              |
-: Grading for Final Course {#tbl-grading tbl-colwidths="[30,30]"}
+| Category       | Percentage    |
+|----------------|---------------|
+| Weekly Reports | 40% (4% x 10) |
+| Project        | 17%           |
+| Presence       | 10%           |
+| Mid Exam       | 15%           |
+| Final Exam     | 15%           |
+| Teamwork       | 3%            |
+
+: Grading for Final Course {#tbl-grading tbl-colwidths="\[30,30\]"}
 
 The final letter grade will be determined based on the following thresholds:
 
@@ -83,12 +96,12 @@ The final letter grade will be determined based on the following thresholds:
 | D            | 63 - 66.99         |
 | D-           | 60 - 62.99         |
 | E            | \< 60              |
-: Final Letter Grades {#tbl-letter-grades tbl-colwidths="[30,30]"}
+
+: Final Letter Grades {#tbl-letter-grades tbl-colwidths="\[30,30\]"}
 
 ## Course policies
 
-::: {.panel-tabset}
-
+:::: panel-tabset
 ### Academic integrity
 
 **TL;DR: Don't cheat!**
@@ -128,17 +141,14 @@ The due dates for assignments are there to help you keep up with the course mate
 ### Attendance policy
 
 Maximum attendance is 75% of the total number of classes. Students who do not meet this requirement will receive a failing grade for the course.
-
-:::
-
+::::
 
 ## Important dates
 
--  18 August - 2 October 2026: Lecture 1
--  5 October - 16 October 2026: Mid Exam
--  19 October - 4 December 2026: Lecture 2
--  7 December - 18 December 2026: Final Exam
-
+-   18 August - 2 October 2026: Lecture 1
+-   5 October - 16 October 2026: Mid Exam
+-   19 October - 4 December 2026: Lecture 2
+-   7 December - 18 December 2026: Final Exam
 
 ## Five tips for success
 
