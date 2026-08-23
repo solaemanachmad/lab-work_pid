@@ -26,7 +26,7 @@
     "href": "course/syllabus.html#course-info",
     "title": "Syllabus",
     "section": "",
-    "text": "Table 1\n\n\n\n\n\n\n\n\n\n\n\n\n\nClass\nDay\nTime\nLocation\n\n\n\n\nLectures\nRI1A1\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nLectures\nRI1A2\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nLectures\nRI1B1\nMonday\n07:15 pm - 10:55 pm\nLab G103\n\n\nLectures\nRI1B2\nMonday\n12:15 pm - 3:55 pm\nLab G103",
+    "text": "Table 1: Schedule of the Course\n\n\n\n\n\n\n\n\n\n\n\n\n\nClass\nDay\nTime\nLocation\n\n\n\n\nPracticum\nRI1A1\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nPracticum\nRI1A2\nTuesday\n12:15 pm - 3:55 pm\nLab G103\n\n\nPracticum\nRI1B1\nMonday\n07:15 pm - 10:55 pm\nLab G103\n\n\nPracticum\nRI1B2\nMonday\n12:15 pm - 3:55 pm\nLab G103",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -37,7 +37,7 @@
     "href": "course/syllabus.html#learning-objectives",
     "title": "Syllabus",
     "section": "Learning objectives",
-    "text": "Learning objectives\nBy the end of the semester, you will be able to…",
+    "text": "Learning objectives\nBy the end of the semester, you will be able to…\n\nAccurately measure electrical quantities within a circuit using proper diagnostic instruments.\nIdentify and classify fundamental electrical components, such as resistors, capacitors, inductors, and diodes.\nConstruct functional Direct Current (DC) circuits in accordance with technical schematics.\nDetermine appropriate conductor sizes and safety ratings for electrical installations supporting IT infrastructure.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -48,18 +48,18 @@
     "href": "course/syllabus.html#textbooks",
     "title": "Syllabus",
     "section": "Textbooks",
-    "text": "Textbooks\nWhile there is no official textbook for the course, we will be assigning readings from the following textbooks.",
+    "text": "Textbooks\nWhile there is no official textbook for the course, we will be assigning readings from the following textbook.\n\nSchaum’s Outline of Electric Circuits by Mahmood Nahvi and Joseph Edminister",
     "crumbs": [
       "Course Information",
       "Syllabus"
     ]
   },
   {
-    "objectID": "course/syllabus.html#lectures-and-labs",
-    "href": "course/syllabus.html#lectures-and-labs",
+    "objectID": "course/syllabus.html#labs",
+    "href": "course/syllabus.html#labs",
     "title": "Syllabus",
-    "section": "Lectures and labs",
-    "text": "Lectures and labs\nThe goal of both the lectures and the labs is for them to be as interactive as possible. My role as instructor is to introduce you new tools and techniques, but it is up to you to take them and make use of them. A lot of what you do in this course will involve writing code, and coding is a skill that is best learned by doing. Therefore, as much as possible, you will be working on a variety of tasks and activities throughout each lecture and lab. You are expected to attend all lecture and lab sessions and meaningfully contribute to in-class exercises and discussion. Additionally, some lectures will feature [application exercises] that will be graded. In addition to application exercises will be periodic activities help build a learning community. These will be short, fun activities that will help everyone in the class connect throughout the semester.",
+    "section": "Labs",
+    "text": "Labs\nThe goal of the labs is to provide you with the knowledge and skills necessary to complete the assignments and exams. The labs will provide hands-on experience with the practical applications of the concepts learned in class. You are expected to attend the labs, as they are integral to your success in this course.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -70,7 +70,7 @@
     "href": "course/syllabus.html#assessment",
     "title": "Syllabus",
     "section": "Assessment",
-    "text": "Assessment\nAssessment for the course is comprised of six components: labs, exams, projects, and teamwork.\n\nLabs\nIn labs, you will apply the concepts discussed in lecture to various data analysis scenarios, with a focus on the computation. Most lab assignments will be completed in teams, and all team members are expected to contribute equally to the completion of each assignment. You are expected to use the team’s GitHub repository on the course’s GitHub organization as the central platform for collaboration. Commits to this repository will be used as a metric of each team member’s relative contribution for each lab, and there will be periodic peer evaluation on the team collaboration. Lab assignments will be completed using Quarto, correspond to an appropriate GitHub repository, and submitted for grading in Gradescope.\nThe lowest lab grade will be dropped at the end of the semester.\n\n\nExams\nThere will be three, take-home, open-note exams. Through these exams you have the opportunity to demonstrate what you’ve learned in the course thus far. The exams will focus on the conceptual understanding of the content, and they may also include small analysis and computational tasks. The content of the exam will be related to the content in the prepare, practice, and perform assignments. More detail about the exams will be given during the semester.\n\n\nProject",
+    "text": "Assessment\nAssessment for the course is comprised of 3 components: Weekly Reports, Exams, and Projects.\n\nWeekly ReportsExamsProject\n\n\nWeekly reports are designed to assess your understanding of the course material and your ability to apply it to practical scenarios. Each week, you will be required to submit a report that summarizes your findings, analyses, and conclusions based on the lab activities and assignments completed during that week.\n\n\nThere will be two, mid exam and final exam, consisting of multiple-choice questions, short answer questions, or maybe even take-home assignments.\n\n\nIn the end of the semester, you will make groups of 3-4 students to work on a project. The project will require you to apply the knowledge and skills you have acquired throughout the course to design and implement a solution to a real-world problem related to digital infrastructure support. The project will be graded based on the quality of the solution, the effectiveness of the implementation, and the clarity of the presentation.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -81,18 +81,7 @@
     "href": "course/syllabus.html#grading",
     "title": "Syllabus",
     "section": "Grading",
-    "text": "Grading\nThe final course grade will be calculated as follows:\n\n\n\nTable 2\n\n\n\n\n\n\n\n\n\nCategory\nPercentage\n\n\n\n\nApplication exercises\n3%\n\n\nHomework\n35% (7% x 5)\n\n\nProject\n15%\n\n\nLab\n14% (2.33% x 6)\n\n\nExam 01\n10%\n\n\nExam 02\n10%\n\n\nExam 03\n10%\n\n\nTeamwork\n3%\n\n\n\n\n\n\nThe final letter grade will be determined based on the following thresholds:\n\n\n\nTable 3\n\n\n\n\n\n\n\n\n\nLetter Grade\nFinal Course Grade\n\n\n\n\nA\n&gt;= 93\n\n\nA-\n90 - 92.99\n\n\nB+\n87 - 89.99\n\n\nB\n83 - 86.99\n\n\nB-\n80 - 82.99\n\n\nC+\n77 - 79.99\n\n\nC\n73 - 76.99\n\n\nC-\n70 - 72.99\n\n\nD+\n67 - 69.99\n\n\nD\n63 - 66.99\n\n\nD-\n60 - 62.99\n\n\nF\n&lt; 60",
-    "crumbs": [
-      "Course Information",
-      "Syllabus"
-    ]
-  },
-  {
-    "objectID": "course/syllabus.html#five-tips-for-success",
-    "href": "course/syllabus.html#five-tips-for-success",
-    "title": "Syllabus",
-    "section": "Five tips for success",
-    "text": "Five tips for success\nYour success on this course depends very much on you and the effort you put into it. The course has been organized so that the burden of learning is on you. Your TAs and I will help you be providing you with materials and answering questions and setting a pace, but for this to work you must do the following:\n\nComplete all the preparation work before class.\nAsk questions. As often as you can. In class, out of class. Ask me, ask the TAs, ask your friends, ask the person sitting next to you. This will help you more than anything else. If you get a question wrong on an assessment, ask us why. If you’re not sure about the homework, ask. If you hear something on the news that sounds related to what we discussed, ask. If the reading is confusing, ask.\nDo the readings.\nDo the homework and lab.The earlier you start, the better. It’s not enough to just mechanically plow through the exercises. You should ask yourself how these exercises relate to earlier material, and imagine how they might be changed (to make questions for an exam, for example.)\nDon’t procrastinate. If something is confusing to you in Week 2, Week 3 will become more confusing, Week 4 even worse, and eventually you won’t know where to begin asking questions. Don’t let the week end with unanswered questions. But if you find yourself falling behind and not knowing where to begin asking, come to office hours, and let me help you identify a good (re)starting point.",
+    "text": "Grading\nThe final course grade will be calculated as follows:\n\n\n\nTable 2: Grading for Final Course\n\n\n\n\n\n\n\n\n\nCategory\nPercentage\n\n\n\n\nWeekly Reports\n40% (4% x 10)\n\n\nProject\n17%\n\n\nPresence\n10%\n\n\nMid Exam\n15%\n\n\nFinal Exam\n15%\n\n\nTeamwork\n3%\n\n\n\n\n\n\nThe final letter grade will be determined based on the following thresholds:\n\n\n\nTable 3: Final Letter Grades\n\n\n\n\n\n\n\n\n\nLetter Grade\nFinal Course Grade\n\n\n\n\nA\n&gt;= 93\n\n\nA-\n90 - 92.99\n\n\nB+\n87 - 89.99\n\n\nB\n83 - 86.99\n\n\nB-\n80 - 82.99\n\n\nC+\n77 - 79.99\n\n\nC\n73 - 76.99\n\n\nC-\n70 - 72.99\n\n\nD+\n67 - 69.99\n\n\nD\n63 - 66.99\n\n\nD-\n60 - 62.99\n\n\nE\n&lt; 60",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -103,7 +92,7 @@
     "href": "course/syllabus.html#course-policies",
     "title": "Syllabus",
     "section": "Course policies",
-    "text": "Course policies\n\nAcademic integrity\nTL;DR: Don’t cheat!\nAll students must adhere to the Universitas Gadjah Mada (UGM) Code of Ethics. As a student of the Internet Engineering Technology (Teknologi Rekayasa Internet) program, you commit to upholding a culture of honesty, fairness, and accountability by pledging:\n\nI will not lie, cheat, plagiarize, or steal in my academic endeavors.\nI will conduct myself honorably.\nI will act if this standard is compromised.\n\nYour Responsibilities Regardless of the class format, you must follow all UGM academic policies. This means:\n\nSubmitting your own original work (including programming code).\nProperly citing all sources.\nStrictly following guidelines for group projects.\n\nIgnoring these requirements is a serious violation. If you have any questions about these policies, please contact your Academic Advisor (DPA) or the Head of the Internet Engineering Technology Program (Sekolah Vokasi UGM).\n\n\nLate work policy\nThe due dates for assignments are there to help you keep up with the course material and to ensure the teaching team can provide feedback within a timely manner. We understand that things come up periodically that could make it difficult to submit an assignment by the deadline. Note that the lowest homework and lab assignment will be dropped to accommodate such circumstances.\n\nHomework and labs may be submitted up to 3 days late. There will be a 5% deduction for each 24-hour period the assignment is late.\nThere is no late work accepted for application exercises, since these are designed to help you prepare for labs and homework.\nThe late work policy for exams will be provided with the exam instructions.\nThe late work policy for the project will be provided with the project instructions.\n\n\n\nRegrade request policy\nRegrade requests must be submitted on Gradescope within a week of when an assignment is returned. Regrade requests will be considered if there was an error in the grade calculation or if you feel a correct answer was mistakenly marked as incorrect. Requests to dispute the number of points deducted for an incorrect response will not be considered. Note that by submitting a regrade request, the entire question will be graded which could potentially result in losing points.\nNo grades will be changed after the final project presentations.\n\n\nAttendance policy",
+    "text": "Course policies\n\nAcademic integrityLate work policyAttendance policy\n\n\nTL;DR: Don’t cheat!\nAll students must adhere to the Universitas Gadjah Mada (UGM) Code of Ethics. As a student of the Internet Engineering Technology (Teknologi Rekayasa Internet) program, you commit to upholding a culture of honesty, fairness, and accountability by pledging:\n\nI will not lie, cheat, plagiarize, or steal in my academic endeavors.\nI will conduct myself honorably.\nI will act if this standard is compromised.\n\nYour Responsibilities Regardless of the class format, you must follow all UGM academic policies. This means:\n\nSubmitting your own original work (including programming code).\nProperly citing all sources.\nStrictly following guidelines for group projects.\n\nIgnoring these requirements is a serious violation. If you have any questions about these policies, please contact your Academic Advisor (DPA) or the Head of the Internet Engineering Technology Program (Sekolah Vokasi UGM).\n\n\n\n\n\n\nImportant\n\n\n\nTipSen is a form of academic dishonesty. Students who submit TP will receive a zero for the assignment and may face further disciplinary action.\n\n\n\n\nThe due dates for assignments are there to help you keep up with the course material and to ensure the teaching team can provide feedback within a timely manner. We understand that things come up periodically that could make it difficult to submit an assignment by the deadline.\n\nThere is no late weekly report accepted for application exercises, since these are designed to help you prepare for labs and homework.\nThe late work policy for exams will be provided with the exam instructions.\nThe late work policy for the project will be provided with the project instructions.\n\n\n\nMaximum attendance is 75% of the total number of classes. Students who do not meet this requirement will receive a failing grade for the course.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -114,7 +103,18 @@
     "href": "course/syllabus.html#important-dates",
     "title": "Syllabus",
     "section": "Important dates",
-    "text": "Important dates",
+    "text": "Important dates\n\n18 August - 2 October 2026: Lecture 1\n5 October - 16 October 2026: Mid Exam\n19 October - 4 December 2026: Lecture 2\n7 December - 18 December 2026: Final Exam",
+    "crumbs": [
+      "Course Information",
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "course/syllabus.html#five-tips-for-success",
+    "href": "course/syllabus.html#five-tips-for-success",
+    "title": "Syllabus",
+    "section": "Five tips for success",
+    "text": "Five tips for success\nYour success on this course depends very much on you and the effort you put into it. The course has been organized so that the burden of learning is on you. Your LAs and I will help you be providing you with materials and answering questions and setting a pace, but for this to work you must do the following:\n\nComplete all the preparation work before class.\nAsk questions. As often as you can. In class, out of class. Ask me, ask the LAs, ask your friends, ask the person sitting next to you. This will help you more than anything else. If you get a question wrong on an assessment, ask us why. If you’re not sure about the homework, ask. If you hear something on the news that sounds related to what we discussed, ask. If the reading is confusing, ask.\nDo the readings.\nDo the homework and lab. The earlier you start, the better. It’s not enough to just mechanically plow through the exercises. You should ask yourself how these exercises relate to earlier material, and imagine how they might be changed (to make questions for an exam, for example.)\nDon’t procrastinate. If something is confusing to you in Week 2, Week 3 will become more confusing, Week 4 even worse, and eventually you won’t know where to begin asking questions. Don’t let the week end with unanswered questions. But if you find yourself falling behind and not knowing where to begin asking, come to office hours, and let me help you identify a good (re)starting point.",
     "crumbs": [
       "Course Information",
       "Syllabus"
@@ -136,7 +136,7 @@
     "href": "course/team.html#lab-assistants",
     "title": "Team",
     "section": "Lab assistants",
-    "text": "Lab assistants\n\n\n\n\n\n\n\n\n\n\nClass\nPhoto\nNIU\nName\nEmail\n\n\n\n\nRI1B1\n\n1\nAssistant Name 1\nassistant1@mail.ugm.ac.id\n\n\n\n2\nAssistant Name 2\nassistant2@mail.ugm.ac.id\n\n\nRI1B2\n\n535867\nFauzan Febriansyah\nfauzan.febriansyah@mail.ugm.ac.id\n\n\n\n539428\nKalya Andriana\nkalya.andriana@mail.ugm.ac.id\n\n\nRI1A1\n\n5\nAssistant Name 5\nassistant5@mail.ugm.ac.id\n\n\n\n6\nAssistant Name 6\nassistant6@mail.ugm.ac.id\n\n\nRI1A2\n\n556548\nDemas Asyam Setya Nugraha\ndemas.asyam@mail.ugm.ac.id\n\n\n\n555596\nSylvia Disna Nur Azizah\nsylvia.disna@mail.ugm.ac.id",
+    "text": "Lab assistants\n\n\n\n\n\n\n\n\n\n\nClass\nPhoto\nNIU\nName\nEmail\n\n\n\n\nRI1B1\n\nXXXXXX\nFatah Mukhlisin\nfatah.mukhlisin@mail.ugm.ac.id\n\n\n\nXXXXXX\nMuhammad Harun Setiaji\nmuhammad.harun@mail.ugm.ac.id\n\n\nRI1B2\n\n535867\nFauzan Febriansyah\nfauzan.febriansyah@mail.ugm.ac.id\n\n\n\n539428\nKalya Andriana\nkalya.andriana@mail.ugm.ac.id\n\n\nRI1A1\n\n5\nAssistant Name 5\nassistant5@mail.ugm.ac.id\n\n\n\n6\nAssistant Name 6\nassistant6@mail.ugm.ac.id\n\n\nRI1A2\n\n556548\nDemas Asyam Setya Nugraha\ndemas.asyam@mail.ugm.ac.id\n\n\n\n555596\nSylvia Disna Nur Azizah\nsylvia.disna@mail.ugm.ac.id",
     "crumbs": [
       "Course Information",
       "Team"
@@ -191,7 +191,7 @@
     "href": "materials/chapter1/spec_measuring.html#procedure",
     "title": "1  Technical Specifications of Devices and Measuring Instruments",
     "section": "1.4 Procedure",
-    "text": "1.4 Procedure\nUsing the equipment and materials listed above, locate and document the technical name plates of at least three (3) different models from each of the following device categories:\n\nDigital or analog multimeter\nGenerator set (genset)\nElectric motor\nBattery (accumulator / lead-acid)\n\nFor each device, record all parameters visible on the name plate and in the operating manual. Use the data tables provided in Section 2.5.",
+    "text": "1.4 Procedure\nUsing the equipment and materials listed above, locate and document the technical name plates of at least three (3) different models from each of the following device categories:\n\nDigital or analog multimeter\nGenerator set (genset)\nElectric motor\nBattery (accumulator / lead-acid)\n\nFor each device, record all parameters visible on the name plate and in the operating manual. Use the data tables provided in Section 1.5.",
     "crumbs": [
       "Weekly materials",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Technical Specifications of Devices and Measuring Instruments</span>"
@@ -286,11 +286,11 @@
     ]
   },
   {
-    "objectID": "materials/chapter2/multimeter_resistor.html#sec-data-specs",
-    "href": "materials/chapter2/multimeter_resistor.html#sec-data-specs",
+    "objectID": "materials/chapter2/multimeter_resistor.html#sec-data-multimeterresistor",
+    "href": "materials/chapter2/multimeter_resistor.html#sec-data-multimeterresistor",
     "title": "2  Introduction to the Multimeter and Resistors",
     "section": "2.5 Data Recording",
-    "text": "2.5 Data Recording\nRecord your findings in the tables below. Add rows as needed if more than three models are examined per category.\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nMultimeter\n\n\n\n\n\nTable 2.1: Multimeter Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nType (analog / digital)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nFrequency (Hz)\n\n\n\n\n\nPower consumption (W)\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nMeasurement ranges\n\n\n\n\n\nInput impedance (Ω)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nGenerator Set\n\n\n\n\n\nTable 2.2: Generator Set Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power output (kVA / kW)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nPower factor (cos φ)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nFuel type\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nElectric Motor\n\n\n\n\n\nTable 2.3: Electric Motor Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nRated power (kW / HP)\n\n\n\n\n\nRated voltage (V)\n\n\n\n\n\nRated frequency (Hz)\n\n\n\n\n\nRated current (A)\n\n\n\n\n\nRated speed (RPM)\n\n\n\n\n\nInsulation class\n\n\n\n\n\nProtection code (IP)\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nBattery (Accumulator)\n\n\n\n\n\nTable 2.4: Battery (Accumulator) Name Plate Data\n\n\n\n\n\n\nParameter\nModel 1\nModel 2\nModel 3\n\n\n\n\nBrand / Model\n\n\n\n\n\nNominal voltage (V)\n\n\n\n\n\nCapacity (Ah)\n\n\n\n\n\nCell type / chemistry\n\n\n\n\n\nCharging voltage (V)\n\n\n\n\n\nMaximum charge current (A)\n\n\n\n\n\nOperating temperature range\n\n\n\n\n\nOther notable specs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table",
+    "text": "2.5 Data Recording\n\n\n  ID        : ___________________________________\n  Name  : ___________________________________\n  Class  : ___________________________________\n\n\nColour-Band Resistor\n\n\n\n\n\nTable 2.1: Colour-Band Resistor Reading\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nColour Band\n\n\n\n\nNo.\n1\n2\n3\n4\n5\nReading Value\n\n\n\n\nR1\n\n\n\n\n\n\n\n\nR2\n\n\n\n\n\n\n\n\nR3\n\n\n\n\n\n\n\n\nR4\n\n\n\n\n\n\n\n\nR5\n\n\n\n\n\n\n\n\nR6\n\n\n\n\n\n\n\n\nR7\n\n\n\n\n\n\n\n\nR8\n\n\n\n\n\n\n\n\nR9\n\n\n\n\n\n\n\n\nR10\n\n\n\n\n\n\n\n\nR11\n\n\n\n\n\n\n\n\nR12\n\n\n\n\n\n\n\n\nR13\n\n\n\n\n\n\n\n\nR14\n\n\n\n\n\n\n\n\nR15\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nResistance Measurement\n\n\n\n\n\nTable 2.2: Needle Pointer Position at Each Multiplier Setting\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNeedle Pointer Position\n\n\n\nNo.\n×1\n×10\n×1k\n×10k\n\n\n\n\nR1\n\n\n\n\n\n\nR2\n\n\n\n\n\n\nR3\n\n\n\n\n\n\nR4\n\n\n\n\n\n\nR5\n\n\n\n\n\n\nR6\n\n\n\n\n\n\nR7\n\n\n\n\n\n\nR8\n\n\n\n\n\n\nR9\n\n\n\n\n\n\nR10\n\n\n\n\n\n\nR11\n\n\n\n\n\n\nR12\n\n\n\n\n\n\nR13\n\n\n\n\n\n\nR14\n\n\n\n\n\n\nR15\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table\n\n\n\n\nChalk Resistor Board\n\n\n\n\n\nTable 2.3: Chalk Resistor Board Reading\n\n\n\n\n\n\nNo.\nLabel\nResistance Value\nAdditional Notes\n\n\n\n\nR1\n\n\n\n\n\nR2\n\n\n\n\n\nR3\n\n\n\n\n\nR4\n\n\n\n\n\nR5\n\n\n\n\n\nR6\n\n\n\n\n\nR7\n\n\n\n\n\nR8\n\n\n\n\n\nR9\n\n\n\n\n\nR10\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Print Table",
     "crumbs": [
       "Weekly materials",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to the Multimeter and Resistors</span>"

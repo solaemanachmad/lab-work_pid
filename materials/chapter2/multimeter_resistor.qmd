@@ -65,9 +65,7 @@ c.  Chalk resistor board.
 2.  Set the measurement mode to **×1**, **×10**, **×1k**, and **×10k** in turn, and record the needle reading for each mode.
 :::
 
-## Data Recording {#sec-data-specs}
- 
-Record your findings in the tables below. Add rows as needed if more than three models are examined per category.
+## Data Recording {#sec-data-multimeterresistor}
  
 ```{=html}
 <script>
@@ -116,40 +114,44 @@ function printTable(id, title) {
 ```
 :::
  
-### Multimeter {.unnumbered}
+### Colour-Band Resistor {.unnumbered}
  
-::: {#print-multimeter}
+::: {#print-colourband}
 ```{r}
-#| label: tbl-multimeter
-#| tbl-cap: "Multimeter Name Plate Data"
+#| label: tbl-colourband
+#| tbl-cap: "Colour-Band Resistor Reading"
 #| echo: false
 #| message: false
 #| warning: false
 library(knitr)
 library(kableExtra)
  
-mm_df <- data.frame(
-  Parameter = c(
-    "Brand / Model", "Type (analog / digital)", "Rated voltage (V)",
-    "Frequency (Hz)", "Power consumption (W)", "Protection code (IP)",
-    "Measurement ranges", "Input impedance (Ω)", "Other notable specs"
-  ),
-  Model1 = rep("", 9),
-  Model2 = rep("", 9),
-  Model3 = rep("", 9)
+cb_df <- data.frame(
+  No    = paste0("R", 1:15),
+  Band1 = rep("", 15),
+  Band2 = rep("", 15),
+  Band3 = rep("", 15),
+  Band4 = rep("", 15),
+  Band5 = rep("", 15),
+  Value = rep("", 15)
 )
  
 if (knitr::is_html_output()) {
-  kable(mm_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
+  kable(cb_df,
+        col.names = c("No.", "1", "2", "3", "4", "5", "Reading Value"),
+        align = c("l", "c", "c", "c", "c", "c", "c"),
+        escape = FALSE) |>
     kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Colour Band" = 5, " " = 1)) |>
+    column_spec(1, width = "3em") |>
     row_spec(0, bold = TRUE)
 } else {
-  kable(mm_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
-    kable_styling(latex_options = "scale_down")
+  kable(cb_df,
+        col.names = c("No.", "1", "2", "3", "4", "5", "Reading Value"),
+        align = c("l", "c", "c", "c", "c", "c", "c"),
+        escape = FALSE) |>
+    kable_styling(latex_options = c("scale_down", "hold_position")) |>
+    add_header_above(c(" " = 1, "Colour Band" = 5, " " = 1))
 }
 ```
 :::
@@ -157,46 +159,48 @@ if (knitr::is_html_output()) {
 ::: {.content-visible when-format="html"}
 <div class="mt-2">
 <button class="btn btn-sm btn-outline-secondary"
-        onclick="printTable('print-multimeter','Multimeter Name Plate Data')">
+        onclick="printTable('print-colourband','Colour-Band Resistor Reading')">
   <i class="bi bi-printer"></i> Print Table
 </button>
 </div>
 :::
  
-### Generator Set {.unnumbered}
+### Resistance Measurement {.unnumbered}
  
-::: {#print-genset}
+::: {#print-resistance}
 ```{r}
-#| label: tbl-genset
-#| tbl-cap: "Generator Set Name Plate Data"
+#| label: tbl-resistance
+#| tbl-cap: "Needle Pointer Position at Each Multiplier Setting"
 #| echo: false
 #| message: false
 #| warning: false
 library(knitr)
 library(kableExtra)
  
-gen_df <- data.frame(
-  Parameter = c(
-    "Brand / Model", "Rated power output (kVA / kW)", "Rated voltage (V)",
-    "Rated frequency (Hz)", "Power factor (cos φ)", "Rated current (A)",
-    "Fuel type", "Protection code (IP)", "Other notable specs"
-  ),
-  Model1 = rep("", 9),
-  Model2 = rep("", 9),
-  Model3 = rep("", 9)
+res_df <- data.frame(
+  No   = paste0("R", 1:15),
+  X1   = rep("", 15),
+  X10  = rep("", 15),
+  X1k  = rep("", 15),
+  X10k = rep("", 15)
 )
  
 if (knitr::is_html_output()) {
-  kable(gen_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
+  kable(res_df,
+        col.names = c("No.", "×1", "×10", "×1k", "×10k"),
+        align = c("l", "c", "c", "c", "c"),
+        escape = FALSE) |>
     kable_styling(full_width = TRUE, font_size = 13) |>
+    add_header_above(c(" " = 1, "Needle Pointer Position" = 4)) |>
+    column_spec(1, width = "3em") |>
     row_spec(0, bold = TRUE)
 } else {
-  kable(gen_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
-    kable_styling(latex_options = "scale_down")
+  kable(res_df,
+        col.names = c("No.", "×1", "×10", "×1k", "×10k"),
+        align = c("l", "c", "c", "c", "c"),
+        escape = FALSE) |>
+    kable_styling(latex_options = c("scale_down", "hold_position")) |>
+    add_header_above(c(" " = 1, "Needle Pointer Position" = 4))
 }
 ```
 :::
@@ -204,46 +208,45 @@ if (knitr::is_html_output()) {
 ::: {.content-visible when-format="html"}
 <div class="mt-2">
 <button class="btn btn-sm btn-outline-secondary"
-        onclick="printTable('print-genset','Generator Set Name Plate Data')">
+        onclick="printTable('print-resistance','Needle Pointer Position at Each Multiplier Setting')">
   <i class="bi bi-printer"></i> Print Table
 </button>
 </div>
 :::
  
-### Electric Motor {.unnumbered}
+### Chalk Resistor Board {.unnumbered}
  
-::: {#print-motor}
+::: {#print-chalkboard}
 ```{r}
-#| label: tbl-motor
-#| tbl-cap: "Electric Motor Name Plate Data"
+#| label: tbl-chalkboard
+#| tbl-cap: "Chalk Resistor Board Reading"
 #| echo: false
 #| message: false
 #| warning: false
 library(knitr)
 library(kableExtra)
  
-mot_df <- data.frame(
-  Parameter = c(
-    "Brand / Model", "Rated power (kW / HP)", "Rated voltage (V)",
-    "Rated frequency (Hz)", "Rated current (A)", "Rated speed (RPM)",
-    "Insulation class", "Protection code (IP)", "Other notable specs"
-  ),
-  Model1 = rep("", 9),
-  Model2 = rep("", 9),
-  Model3 = rep("", 9)
+chalk_df <- data.frame(
+  No    = paste0("R", 1:10),
+  Label = rep("", 10),
+  Value = rep("", 10),
+  Notes = rep("", 10)
 )
  
 if (knitr::is_html_output()) {
-  kable(mot_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
+  kable(chalk_df,
+        col.names = c("No.", "Label", "Resistance Value", "Additional Notes"),
+        align = c("l", "c", "c", "c"),
+        escape = FALSE) |>
     kable_styling(full_width = TRUE, font_size = 13) |>
+    column_spec(1, width = "3em") |>
     row_spec(0, bold = TRUE)
 } else {
-  kable(mot_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
-    kable_styling(latex_options = "scale_down")
+  kable(chalk_df,
+        col.names = c("No.", "Label", "Resistance Value", "Additional Notes"),
+        align = c("l", "c", "c", "c"),
+        escape = FALSE) |>
+    kable_styling(latex_options = c("scale_down", "hold_position"))
 }
 ```
 :::
@@ -251,55 +254,7 @@ if (knitr::is_html_output()) {
 ::: {.content-visible when-format="html"}
 <div class="mt-2">
 <button class="btn btn-sm btn-outline-secondary"
-        onclick="printTable('print-motor','Electric Motor Name Plate Data')">
-  <i class="bi bi-printer"></i> Print Table
-</button>
-</div>
-:::
- 
-### Battery (Accumulator) {.unnumbered}
- 
-::: {#print-battery}
-```{r}
-#| label: tbl-battery
-#| tbl-cap: "Battery (Accumulator) Name Plate Data"
-#| echo: false
-#| message: false
-#| warning: false
-library(knitr)
-library(kableExtra)
- 
-bat_df <- data.frame(
-  Parameter = c(
-    "Brand / Model", "Nominal voltage (V)", "Capacity (Ah)",
-    "Cell type / chemistry", "Charging voltage (V)",
-    "Maximum charge current (A)", "Operating temperature range",
-    "Other notable specs"
-  ),
-  Model1 = rep("", 8),
-  Model2 = rep("", 8),
-  Model3 = rep("", 8)
-)
- 
-if (knitr::is_html_output()) {
-  kable(bat_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
-    kable_styling(full_width = TRUE, font_size = 13) |>
-    row_spec(0, bold = TRUE)
-} else {
-  kable(bat_df,
-        col.names = c("Parameter", "Model 1", "Model 2", "Model 3"),
-        align = c("l", "c", "c", "c"), escape = FALSE) |>
-    kable_styling(latex_options = "scale_down")
-}
-```
-:::
- 
-::: {.content-visible when-format="html"}
-<div class="mt-2">
-<button class="btn btn-sm btn-outline-secondary"
-        onclick="printTable('print-battery','Battery Name Plate Data')">
+        onclick="printTable('print-chalkboard','Chalk Resistor Board Reading')">
   <i class="bi bi-printer"></i> Print Table
 </button>
 </div>
